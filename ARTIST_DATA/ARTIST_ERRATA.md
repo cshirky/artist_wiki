@@ -202,7 +202,7 @@ Artists formerly listed in `ARTIST_IMAGE_NOWIKI.md` whose Wikipedia pages were f
 - [Museum page](https://www.studiomuseum.org/artists/leonel-nussa-2)
 - [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Leonel%20Nussa)
 - [Search Google](https://www.google.com/search?q=Leonel%20Nussa%20artist)
-- Notes: Museum-side duplicate (short-name entry) of Leonel López-Nussa (1916–2004), whose full-name entry remains in ARTISTS_NOIMAGE_NOWIKI.md.
+- Notes: Museum-side duplicate (short-name entry) of Leonel López-Nussa (1916–2004), whose full-name entry remains in ARTIST_NOIMAGE_NOWIKI.md.
 
 ## P.H. Polk
 

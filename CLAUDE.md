@@ -75,7 +75,7 @@ CLAUDE.md, not left to be re-explained per machine.
   - `ARTIST_IMAGE_NOWIKI.md` — in-app (flashcards) artists with no
     confident Wikipedia match, with the manual review workflow documented
     in its intro.
-  - `ARTISTS_NOIMAGE_NOWIKI.md` — museum-listed artists with no artwork
+  - `ARTIST_NOIMAGE_NOWIKI.md` — museum-listed artists with no artwork
     entries/images and no Wikipedia match — the background-docket pool.
   - `ARTIST_NOIMAGE_WIKI.md` — no-image artists whose Wikipedia pages the
     matcher found; proposals pending review.
@@ -93,7 +93,7 @@ CLAUDE.md, not left to be re-explained per machine.
 ## Docket workflow
 
 1. An artist lands in a docket pool (`ARTIST_IMAGE_NOWIKI.md` or
-   `ARTISTS_NOIMAGE_NOWIKI.md`) because `wiki_match.py` found no confident
+   `ARTIST_NOIMAGE_NOWIKI.md`) because `wiki_match.py` found no confident
    Wikipedia match.
 2. A docket is scaffolded in `dockets/<slug>.md` with the standard section
    headers (Own site, Social media, Bio, Shown at, Press, Wikipedia
