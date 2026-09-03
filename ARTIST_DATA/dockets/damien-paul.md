@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Damien%20Paul)
+- [Search Google](https://www.google.com/search?q=Damien%20Paul%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Every "Damien Paul" hit is a coincidental first-name/middle-name collision: footballer Damien Paul McCrory, Bayesian statistician Paul Damien (cited as "Damien, Paul" in reference lists on Truncated normal distribution, Exchangeable random variables, Credibility theory), SDP council candidate Damien Paul Sharpe, director Paul Cox's Father Damien film, actor Paul Wesley as "Damien", and Angela Browne's sons Damien and Paul. Nothing for a b. 1941 sculptor; "Damien Paul" + sculptor returns zero.

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Philip%20Thomas)
+- [Search Google](https://www.google.com/search?q=Philip%20Thomas%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [National Gallery of Jamaica](https://en.wikipedia.org/wiki/National_Gallery_of_Jamaica) — named in the roll of Jamaican artists whose work the gallery holds: "John Dunkley, Mallica 'Kapo' Reynolds, Edna Manley, Barrington Watson, Albert Artwell, Everald Brown, Cecil Baugh, Albert Huie, Carl Abrahams, Osmond Watson, Judy Ann MacMillan, Omari Ra, Laura Facey, Jasmine Thomas-Girvan, Petrona Morrison, Hope Brooks, Ebony G. Patterson, Philip Thomas and Leasho Johnson." The company he keeps — Ebony G. Patterson, Leasho Johnson, Omari Ra — is the contemporary Jamaican cohort this artist (b. 1980) belongs to. The other 310 hits are all namesakes (Cutty Ranks, diplomat Philip T. Reeker, MP Philip Hollobone, Tubby Clayton, honours-list entries).

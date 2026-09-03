@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Rafael%20Morla)
+- [Search Google](https://www.google.com/search?q=Rafael%20Morla%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Rafael Morla" returns 0 fulltext hits; insource:/Rafael Morla/ returns one false positive, a Mexican parish priest named Emiliano Rafael Morlan Linares in Santiago Apóstol Parish (Tequixquiac). No article is titled with the name.

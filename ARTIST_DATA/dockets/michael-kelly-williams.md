@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Michael%20Kelly%20Williams)
+- [Search Google](https://www.google.com/search?q=Michael%20Kelly%20Williams%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Intervale Avenue station](https://en.wikipedia.org/wiki/Intervale_Avenue_station) — credits him with the station's MTA Arts commission: "Artwork called El 2/El 5 by Michael Kelly Williams was installed in the mezzanine and features two mosaic murals depicting underground and elevated tracks."

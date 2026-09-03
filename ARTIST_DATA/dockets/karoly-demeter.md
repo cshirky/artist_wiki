@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Karoly%20Demeter)
+- [Search Google](https://www.google.com/search?q=Karoly%20Demeter%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The one fulltext hit, [List of Hungarian botanists](https://en.wikipedia.org/wiki/List_of_Hungarian_botanists), is a bryologist Károly Demeter (1852–1890) — wrong field, wrong dates. Also searched the Hungarian name order "Demeter Károly": only fictional characters in the film articles [Money Is Coming](https://en.wikipedia.org/wiki/Money_Is_Coming) and [The Poor Rich (1959 film)](https://en.wikipedia.org/wiki/The_Poor_Rich_(1959_film)). Nothing for this artist (1892–1983).

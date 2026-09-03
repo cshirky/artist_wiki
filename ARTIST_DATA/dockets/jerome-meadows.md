@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jerome%20Meadows)
+- [Search Google](https://www.google.com/search?q=Jerome%20Meadows%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Carry the Rainbow on Your Shoulders](https://en.wikipedia.org/wiki/Carry_the_Rainbow_on_Your_Shoulders) — a whole article about one of his works: "a public artwork by American artist Jerome Meadows, located in the Adams Morgan neighborhood in Washington, D.C."

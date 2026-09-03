@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Cassi%20Namoda)
+- [Search Google](https://www.google.com/search?q=Cassi%20Namoda%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [List of Vogue Italia cover models](https://en.wikipedia.org/wiki/List_of_Vogue_Italia_cover_models) — listed in the "Photographer/Artist" column for a January 2021 cover featuring model Ambar Cristal Zarzuela, alongside Vanessa Beecroft, David Salle, Milo Manara and Yoshitaka Amano in that all-artist cover issue.

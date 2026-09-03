@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Modou%20Dieng)
+- [Search Google](https://www.google.com/search?q=Modou%20Dieng%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Modou Dieng" returns 0 article-namespace hits, including under the working name Modou Dieng Yacine, and no article is titled with the name. No namesake to rule out.

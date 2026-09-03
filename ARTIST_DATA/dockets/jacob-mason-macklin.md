@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jacob%20Mason-Macklin)
+- [Search Google](https://www.google.com/search?q=Jacob%20Mason-Macklin%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Jacob Mason-Macklin" returns 0 fulltext hits and insource:"Jacob Mason-Macklin" returns 0. No namesakes to rule out; the name does not appear anywhere in article space.

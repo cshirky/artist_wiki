@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Duron%20Jackson)
+- [Search Google](https://www.google.com/search?q=Duron%20Jackson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Both "Duron Jackson" hits are DuRon Jackson, a Huntington, West Virginia at-large city councilman and 2024 mayoral / 2026 state-senate candidate — a politician, not this b. 1965 sculptor. "Duron Jackson" + artist returns zero. No namesake articles exist.

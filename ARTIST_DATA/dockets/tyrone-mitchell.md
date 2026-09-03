@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Tyrone%20Mitchell)
+- [Search Google](https://www.google.com/search?q=Tyrone%20Mitchell%20artist)
+- Search lands on: [49th Street Elementary School shooting](https://en.wikipedia.org/wiki/49th_Street_Elementary_School_shooting) — 1984 school shooting in Los Angeles. Rejected by matcher: birth/death years don't match ours; description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [William T. Williams](https://en.wikipedia.org/wiki/William_T._Williams) — "Williams travelled to Venezuela with painter Jack Whitten and sculptors Melvin Edwards and Tyrone Mitchell for the opening of their exhibition Espiritu & Materia at the Museum of Visual Arts, Alejandro Otero."

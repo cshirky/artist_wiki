@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Roy%20Gumpel)
+- [Search Google](https://www.google.com/search?q=Roy%20Gumpel%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Stanley Marsh 3](https://en.wikipedia.org/wiki/Stanley_Marsh_3) — cited in the external links as the subject of a 1995 documentary: "Rt.66..The Mother Road", featuring photographer Roy Gumpel, shot in 1995."

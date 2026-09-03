@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Michael%20Queenland)
+- [Search Google](https://www.google.com/search?q=Michael%20Queenland%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Institute of Contemporary Art, Los Angeles](https://en.wikipedia.org/wiki/Institute_of_Contemporary_Art,_Los_Angeles) — listed among the museum's solo exhibitions under Elsa Longhauser: "Yoshimoto Nara (2000), Urs Fischer (2002), Terry Allen (2004), Michael Queenland (2012), and Mickalene Thomas (2012)."

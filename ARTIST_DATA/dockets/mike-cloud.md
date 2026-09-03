@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Mike%20Cloud)
+- [Search Google](https://www.google.com/search?q=Mike%20Cloud%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Nyeema Morgan](https://en.wikipedia.org/wiki/Nyeema_Morgan) — twice: her two-person show "Asians Smaisians and Other Racial Slurs with the artist Mike Cloud at the Marlborough Contemporary Gallery in New York," and in her personal life, "Morgan lives in Chicago and is married to artist Mike Cloud."

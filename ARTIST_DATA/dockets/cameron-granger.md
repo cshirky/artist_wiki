@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Cameron%20Granger)
+- [Search Google](https://www.google.com/search?q=Cameron%20Granger%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [List of Off the Air episodes](https://en.wikipedia.org/wiki/List_of_Off_the_Air_episodes) — credited for a segment in the Adult Swim series: "*Exorcism* by Cameron Granger, starring Hakim Callwood, Vivian Edoja, and Dom Deshawn." Confirmed as the Columbus, Ohio filmmaker (Studio Museum AIR 2021–22) via press on the Sarah Schmidt–curated episode, which names Granger and Callwood as contributors. The other hit, the City of Greater Geelong mayor 2010–2012, is an unrelated namesake.

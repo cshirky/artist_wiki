@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Tariku%20Shiferaw)
+- [Search Google](https://www.google.com/search?q=Tariku%20Shiferaw%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Abstract art by African-American artists](https://en.wikipedia.org/wiki/Abstract_art_by_African-American_artists) — listed among the artists surveyed, between Samuel Ross and Alvin Smith, cited to his Addis Fine Art biography.

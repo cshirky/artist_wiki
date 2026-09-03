@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Patricia%20Satterwhite)
+- [Search Google](https://www.google.com/search?q=Patricia%20Satterwhite%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Jacolby Satterwhite](https://en.wikipedia.org/wiki/Jacolby_Satterwhite) — her son's article covers her at length: "His mother was self-taught artist Patricia Satterwhite," whose "schematic drawings/inventions of ordinary objects" his work is built from; it notes she died in 2016, and that his 2019 Pioneer Works show expanded "Patricia Satterwhite's original a cappella recordings from the 1990s." His 2013 solo shows included The House of Patricia, Satterwhite at Mallorca Landings Gallery.

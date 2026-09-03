@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=James%20Andrew%20Brown)
+- [Search Google](https://www.google.com/search?q=James%20Andrew%20Brown%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Clement Alexander Price](https://en.wikipedia.org/wiki/Clement_Alexander_Price) — in the Rutgers-Newark historian's list of writings: "'James A. Brown, Fellow Traveler', in The Power Within: An Exhibition of Recent Works by artist James Andrew Brown (Newark, NJ: Rutgers, The State University of New Jersey, 1991)." A catalogue essay Price wrote about this artist, not a coincidental co-author name. The three other fulltext hits are namesakes: James Andrew Broun-Ramsay, 1st Marquess of Dalhousie; an 1842 Edinburgh Arrow accountant; and a 2014 Norfolk, Virginia police-shooting victim.

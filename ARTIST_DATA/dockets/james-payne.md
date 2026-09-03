@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=James%20Payne&fulltext=1)
+- [Search Google](https://www.google.com/search?q=James%20Payne%20artist)
+- Review notes: Search redirected to a disambiguation page (https://en.wikipedia.org/wiki/James_Payne) with no matching artist entry; link updated to show full-text search results.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "James Payne" returns 140 fulltext hits, all namesakes: the James Payne disambiguation page, an English cricketer, Liberian president James Spriggs Payne, drummers James Payne of Kataklysm/Vital Remains and of Tommy James and the Shondells, the British TV writer James Payne (Death in Paradise, Ashes to Ashes), an 1890s USS Charleston captain, lynching victim Jesse James Payne, and a Cleveland patrolman. Searches pairing the name with photographer, Harlem and "Studio Museum" returned nothing for this artist.

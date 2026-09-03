@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Cameron%20Clayborn)
+- [Search Google](https://www.google.com/search?q=Cameron%20Clayborn%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Baloise Art Prize](https://en.wikipedia.org/wiki/Baloise_Art_Prize) — named as a 2021 winner of the Art Basel prize: "2021 – Hana Miletić, Cameron Clayborn."

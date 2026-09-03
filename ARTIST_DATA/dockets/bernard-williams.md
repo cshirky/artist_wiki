@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Bernard%20Williams)
+- [Search Google](https://www.google.com/search?q=Bernard%20Williams%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Jan Cicero Gallery](https://en.wikipedia.org/wiki/Jan_Cicero_Gallery) — named as one of the Chicago gallery's representational artists: "Keith Morrison and Bernard Williams created work incorporating African–American iconography."

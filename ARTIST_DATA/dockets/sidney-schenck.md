@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Sidney%20Schenck)
+- [Search Google](https://www.google.com/search?q=Sidney%20Schenck%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Zero fulltext hits for "Sidney Schenck" in article space, and no article titled with the name. No namesakes to rule out.

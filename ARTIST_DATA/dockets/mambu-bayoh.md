@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Mambu%20Bayoh)
+- [Search Google](https://www.google.com/search?q=Mambu%20Bayoh%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Mambu Bayoh" returns 0 article-namespace hits, and no article is titled with the name. Surname-only searching is unusable: "Bayoh" hits are dominated by Malakai Bayoh (Britain's Got Talent singer) and Sheku Bayoh (Scottish death-in-custody case), neither related to this artist.

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Saturnino%20Portuondo%20Odio)
+- [Search Google](https://www.google.com/search?q=Saturnino%20Portuondo%20Odio%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Zero hits for "Saturnino Portuondo Odio"; also tried the working name "Pucho Odio" (insource, zero hits) and "Odio" combined with Cuban/artist/Miami/folk terms, which returns only the Spanish word odio in song titles and unrelated Latin-music year articles. This Cuban self-taught artist (1928-1997) has no Wikipedia footprint.

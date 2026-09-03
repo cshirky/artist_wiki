@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Stan%20Squirewell)
+- [Search Google](https://www.google.com/search?q=Stan%20Squirewell%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Stan Squirewell" returns 0 hits; the bare surname returns only two unrelated people (Lisa Squirewell, an East Carolina basketball player, and Michael Squirewell, a 2008 South Carolina Senate primary candidate). No namesake articles exist.

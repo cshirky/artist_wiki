@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Coumba%20Samba)
+- [Search Google](https://www.google.com/search?q=Coumba%20Samba%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [NEW YORK (band)](https://en.wikipedia.org/wiki/NEW_YORK_(band)) — she is half of the duo: "an electronic and art pop duo originally from London, consisting of artists Coumba Samba and Gretchen Lawrence... Samba grew up in Harlem and Senegal"; the article adds that "Samba primarily work[s] as a sculptor," matching this docket's single sculpture.

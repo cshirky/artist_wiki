@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Clarence%20M.%20Queen)
+- [Search Google](https://www.google.com/search?q=Clarence%20M.%20Queen%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Clarence M. Queen" returns 0 hits. The 22 hits for "Clarence Queen" are all word-adjacency artifacts in British royal genealogy — "Princess Elizabeth of Clarence / Queen Victoria" in navbox lists, and the Duke of Clarence alongside Queen Victoria or Queen Elizabeth I. Adding "sculptor", "artist" or "Harlem" surfaces nothing for this sculptor.

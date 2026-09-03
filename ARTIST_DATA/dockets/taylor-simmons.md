@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Taylor%20Simmons)
+- [Search Google](https://www.google.com/search?q=Taylor%20Simmons%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The 21 hits for "Taylor Simmons" are all namesakes or coincidental word pairs: Benjamin Taylor Simmons (US brigadier general, 1871–1933), William Taylor Simmons (Mississippi legislator, b. 1872), a CBC arts journalist whose bylines appear in Tank Standing Buffalo and List of Indigenous Canadian films, an Angus Taylor Simmons at the Shenyang consulate, and actresses/characters (Jennette McCurdy, Theresa Donovan). Nothing connected to a Studio Museum artist.

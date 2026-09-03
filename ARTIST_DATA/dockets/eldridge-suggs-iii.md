@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Eldridge%20Suggs%20III)
+- [Search Google](https://www.google.com/search?q=Eldridge%20Suggs%20III%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Eldridge Suggs III", "Eldridge Suggs", and insource:"Eldridge Suggs" — zero hits in article space. No namesake articles and no surname-only leads; "Suggs" hits are all Shaun Suggs / Suggs of Madness, unrelated.

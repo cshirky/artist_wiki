@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jared%20Owens)
+- [Search Google](https://www.google.com/search?q=Jared%20Owens%20artist)
+- Search lands on: [Jar'Edo Wens hoax](https://en.wikipedia.org/wiki/Jar'Edo_Wens_hoax) — Deliberately fictitious Wikipedia article. Rejected by matcher: description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [Alysa Nahmias](https://en.wikipedia.org/wiki/Alysa_Nahmias) — the documentary *Art & Krimes by Krimes* (2021) "also features the stories and artwork of artists Russell Craig, Gilberto Rivera and Jared Owens." Identity confirmed: the film is about artists who made work during and after incarceration, matching this docket's artist, whose Studio Museum work *Shadowboxing #3* (2022) is made with "soil from prisonyard at F.C.I. Fairton." All other fulltext hits are an Australian journalist at *The Australian* (bylines cited across Queensland politics articles), rugby/league/Little League players, and the Jar'Edo Wens hoax page.

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Brett%20Cook-Dizney)
+- [Search Google](https://www.google.com/search?q=Brett%20Cook-Dizney%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Liz Lerman](https://en.wikipedia.org/wiki/Liz_Lerman) — "Following a three-year senior fellowship at the Yerba Buena Center for the Arts in San Francisco, California, Liz Lerman and Brett Cook shared the interactive exhibition *Reflection & Action* which was open to the public from October 2022 to April 2023." Mentioned under his current working name, Brett Cook; "Cook-Dizney" itself returns 0 hits anywhere on Wikipedia.

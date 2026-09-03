@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jerald%20Ieans)
+- [Search Google](https://www.google.com/search?q=Jerald%20Ieans%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Debra Drexler](https://en.wikipedia.org/wiki/Debra_Drexler) — credited as curator of her St. Louis solo show: "a 1991 review of her solo show at Utopian Loft (St. Louis) curated by Jerald Ieans in the New Art Examiner." Identity fits the St. Louis painter of this docket (Studio Museum work *Naked Blossoms & Macho Flowers*, 2002–03); the name has no namesakes on Wikipedia.

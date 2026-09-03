@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Paul%20Anthony%20Smith)
+- [Search Google](https://www.google.com/search?q=Paul%20Anthony%20Smith%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Jack Shainman Gallery](https://en.wikipedia.org/wiki/Jack_Shainman_Gallery) — listed among the gallery's represented artists, cited to the New York Times profile "An Artist Who Creates Joyful, Shimmering Images of West Indian Culture," alongside Malick Sidibé, Hank Willis Thomas and Lynette Yiadom-Boakye.

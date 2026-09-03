@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=David%20Shrobe)
+- [Search Google](https://www.google.com/search?q=David%20Shrobe%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Sugar Hill Children's Museum](https://en.wikipedia.org/wiki/Sugar_Hill_Children%27s_Museum) — named as a past artist in residence at the Harlem museum: "Previous artists in residence include David Shrobe, Derek Fordjour, Leslie Jimenez, Damien Davis, Lina Puerta, and Dionis…"

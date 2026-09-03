@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Aj%20Smith)
+- [Search Google](https://www.google.com/search?q=Aj%20Smith%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None confirmed. Not counted, but flagging for human review: Wikipedia has [A.J. Smith (artist)](https://en.wikipedia.org/wiki/A.J._Smith_(artist)) — American printmaker, b. 1952, from Jonestown MS, professor at U. Arkansas Little Rock, MFA Queens College CUNY. Same birth year as this docket's artist, but the article has no Harlem/Studio Museum connection, so identity is unconfirmed.

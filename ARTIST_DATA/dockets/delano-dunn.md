@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Delano%20Dunn)
+- [Search Google](https://www.google.com/search?q=Delano%20Dunn%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext and insource searches for "Delano Dunn" both return zero article-space hits; the loose "Delano Dunn" query only surfaces unrelated Delano (FDR, Del McCoury, Gerald Curtis Delano) and Dunn (Dorothy Dunn, Katherine Dunn) matches. No namesake articles exist.

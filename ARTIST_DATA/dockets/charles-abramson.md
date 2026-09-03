@@ -31,6 +31,12 @@
 - ["Charles Abramson: A Dream of Life and Victory" (journal article, EBSCO index)](http://connection.ebscohost.com/c/articles/17142128/charles-abramson-dream-life-victory) — full text likely needs library access
 - [Jorge Luis Rodriguez — "Installation in Memory of Charles Abramson: The Bending of Osanyin (1989–94)"](https://jorgeluisatelier212.com/osanyin/) — memorial work by his collaborator, with context
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Charles%20Abramson)
+- [Search Google](https://www.google.com/search?q=Charles%20Abramson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Jorge Luis Rodriguez](https://en.wikipedia.org/wiki/Jorge_Luis_Rodriguez) — "Rodriguez collaborated with Harlem-born artist Charles Abramson on the exhibition 'Orisha/Santos: An Artistic Interpretation of the Seven African Powers,' exploring the iconographic syncretism between Yoruba deities and Catholic saints in the Santería religion." The piece was reinstalled at Ki Smith Gallery in 2025.

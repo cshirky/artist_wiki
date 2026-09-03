@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Hayward%20Oubre)
+- [Search Google](https://www.google.com/search?q=Hayward%20Oubre%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Both "Hayward Oubre" fulltext search and insource:"Hayward Oubre" return 0 hits. A broader insource:/Oubre/ sweep returns only the NBA player Kelly Oubre Jr., NFL lineman Louis Oubre, Louisiana politician George T. Oubre, and reference-list citations to historians Claude F. Oubre (Forty Acres and a Mule) and Alondra Oubré — no visual artist. Not even the wire-sculpture work he is known for is described anywhere on Wikipedia.

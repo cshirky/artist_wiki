@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Kenseth%20Armstead)
+- [Search Google](https://www.google.com/search?q=Kenseth%20Armstead%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [List of Creative Capital grant recipients](https://en.wikipedia.org/wiki/List_of_Creative_Capital_grant_recipients) — first name in the Film/Video section of the 2009 awards: "Kenseth Armstead, Anita Chang, Erin Cosgrove, Marshall Curry and Sam Cullman, Rodney Evans, Lynn Hershman Leeson…"

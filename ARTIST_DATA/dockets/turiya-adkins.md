@@ -32,6 +32,12 @@
 - [1202 Magazine — "Art as a Form of Resistance: In Conversation with Turiya Adkins"](https://www.1202magazine.com/art/art-as-a-form-of-resistance-in-conversation-with-turiya-adkins)
 - [Surface Magazine — "Turiya Adkins: More Than a Notion" (exhibition feature)](https://www.surfacemag.com/events/turiya-adkins-more-than-a-notion/)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Turiya%20Adkins)
+- [Search Google](https://www.google.com/search?q=Turiya%20Adkins%20artist)
+- Review notes: No page; no matches. Personal page: https://www.turiyaadkins.com/. Many gallery links
+
 ## Wikipedia mentions (up to 5)
 
 - [Terry Adkins](https://en.wikipedia.org/wiki/Terry_Adkins) — named as the sculptor's child in the article's closing line: "He was married to Merele Williams (Adkins) and had a son, Titus Hamilton Adkins, and a daughter, Turiya Hamlet Adkins." Identity is very likely but not certain: the name is rare, Terry Adkins was a Black artist who died in Brooklyn in 2014, and this docket's artist is a Brooklyn-based artist b. 1998 New York — but the article gives no dates or occupation for the daughter, so a human should confirm.

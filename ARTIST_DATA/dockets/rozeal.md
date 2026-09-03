@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Rozeal.)
+- [Search Google](https://www.google.com/search?q=Rozeal.%20artist)
+- Review notes: Match: https://en.wikipedia.org/wiki/Iona_Rozeal_Brown — the museum's own duplicate artist entry (slug iona-rozeal-brown) equates Rozeal. with Iona Rozeal Brown; Wikipedia describes her as "American painter", lead opens "Rozeal is a contemporary American artist"
+
 ## Wikipedia mentions (up to 5)
 
 - Note first: this artist does have her own Wikipedia article, [Iona Rozeal Brown](https://en.wikipedia.org/wiki/Iona_Rozeal_Brown) ("Rozeal is a contemporary American artist known for her colourful and complex cross cultural painting technique"), so the docket's no-Wikipedia premise is wrong and should be corrected. Mentions elsewhere follow.

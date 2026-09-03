@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Gerald%20Jackson)
+- [Search Google](https://www.google.com/search?q=Gerald%20Jackson%20artist)
+- Search lands on: [Gerald Jackson](https://en.wikipedia.org/wiki/Gerald_Jackson) — English flautist. Rejected by matcher: description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [Bomb (magazine)](https://en.wikipedia.org/wiki/Bomb_(magazine)) — named in the roster of BOMB's Oral History Project, "dedicated to collecting, developing, and preserving the stories of distinguished visual artists of the African Diaspora": "Stanley Whitney by Alteronce Gumby, Gerald Jackson by Stanley Whitney, Eldzier Cortor by Terry Carbone, Peter Bradley by Steve Cannon…"

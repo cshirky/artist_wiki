@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Francisco%20Alvarado-Ju%C3%A1rez)
+- [Search Google](https://www.google.com/search?q=Francisco%20Alvarado-Ju%C3%A1rez%20artist)
+- Review notes: No page; few matches (see e.g. https://en.wikipedia.org/wiki/Pablo_Zelaya_Sierra); Personal page: https://www.franciscoalvarado.com/. Many gallery links
+
 ## Wikipedia mentions (up to 5)
 
 - [Pablo Zelaya Sierra](https://en.wikipedia.org/wiki/Pablo_Zelaya_Sierra) — named in the "See also" roll of Honduran artists appended to the painter's article, between Arturo Moon and Carlos Zúñiga Figueroa: "Francisco Alvarado Juárez" (unlinked, no hyphen). Matches this docket's Honduran-born artist (b. 1950).

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Timothy%20Yanick%20Hunter)
+- [Search Google](https://www.google.com/search?q=Timothy%20Yanick%20Hunter%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Art Gallery of Ontario](https://en.wikipedia.org/wiki/Art_Gallery_of_Ontario) — listed in the AGO's artist-in-residence roster: "Timothy Yanick Hunter (August 4 – September 30, 2021)".

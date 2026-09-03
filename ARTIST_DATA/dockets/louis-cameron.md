@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Louis%20Cameron)
+- [Search Google](https://www.google.com/search?q=Louis%20Cameron%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Post-black art](https://en.wikipedia.org/wiki/Post-black_art) — listed among the Freestyle artists who defined the term: "Artists featured in The Studio Museum in Harlem's Freestyle show included Kori Newkirk, Laylah Ali, Eric Wesley, Senam Okudzeto, David McKenzie, Susan Smith-Pinelo, Sanford Biggers, Louis Cameron, Deborah Grant, Rashid Johnson, Arnold Kemp, Julie Mehretu, Mark Bradford and Jennie C. Jones."

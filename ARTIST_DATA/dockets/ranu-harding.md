@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Ranu%20Harding)
+- [Search Google](https://www.google.com/search?q=Ranu%20Harding%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Ranu Harding" returns 0 fulltext hits and insource:/Ranu Harding/ returns 0. No namesake and no article titled with the name — the name does not appear anywhere on Wikipedia.

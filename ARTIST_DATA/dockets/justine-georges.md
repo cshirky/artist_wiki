@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Justine%20Georges)
+- [Search Google](https://www.google.com/search?q=Justine%20Georges%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Justine Georges" returns 0 article hits. A combined "Justine Georges" OR "Justin Georges" search returns only middle-name namesakes: Cameroonian bishop Justin Georges Ebengue, geodesist Antoine François Jacques Justin Georges Perrier, and two French film cast lists. Nothing for the sculptor of the Studio Museum's *Unknown (Fist)* (1969, metal cut from an oil drum). Note the museum also lists a separate artist "Justin George" (docket justin-georges.md), likewise not found.

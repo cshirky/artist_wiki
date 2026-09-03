@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Quentin%20Morris)
+- [Search Google](https://www.google.com/search?q=Quentin%20Morris%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Pew Center for Arts & Heritage](https://en.wikipedia.org/wiki/Pew_Center_for_Arts_%26_Heritage) — listed in the fellows table as a 2018 Pew Fellow: "David Hartt, David Ludwig, Ken Lum, Diane Monroe, Quentin Morris, Jonathan Olshefski, Michelle Angela Ortiz, Ursula Rucker, Leah Stein, Zaye Tete, Alex Torra, and Rachel Zolf."

@@ -30,6 +30,12 @@
 - [The Guardian (Nigeria) — "With vision of last quarter, 50 years of Osogbo art glows in Lagos"](https://guardian.ng/art/with-vision-of-last-quarter-50-years-of-osogbo-art-glows-in-lagos/)
 - [Smithsonian Institution — "Bisi Fabunmi" (library/object record)](https://www.si.edu/object/siris_sil_681035)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Adebisi%20Fabunmi)
+- [Search Google](https://www.google.com/search?q=Adebisi%20Fabunmi%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Adebisi Fabunmi" and "Bisi Fabunmi" (fulltext, article namespace) and the bare surname "Fabunmi" (49 hits). All are unrelated Nigerian namesakes — [L. A. Fabunmi](https://en.wikipedia.org/wiki/L._A._Fabunmi) (diplomat), [Fabunmi of Okemesi](https://en.wikipedia.org/wiki/Fabunmi_of_Okemesi) (19th-century Yoruba warlord/king), [Olavale Fabunmi](https://en.wikipedia.org/wiki/Olavale_Fabunmi) (footballer) — or Oshogbo-movement articles that don't actually name him.

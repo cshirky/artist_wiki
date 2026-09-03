@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=James%20H.%20Karales)
+- [Search Google](https://www.google.com/search?q=James%20H.%20Karales%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Look (American magazine)](https://en.wikipedia.org/wiki/Look_(American_magazine)) — has a section headed "James Karales": "James Karales was a photographer for Look from 1960 to 1971. Covering the Civil Rights Movement throughout its duration, he took many memorable photographs, including the iconic photograph of the Selma to Montgomery march…"

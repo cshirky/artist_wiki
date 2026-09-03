@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Terrell%20Richard%20Avedon%20Studio)
+- [Search Google](https://www.google.com/search?q=Terrell%20Richard%20Avedon%20Studio%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search returns 0 hits for "Terrell Richard Avedon Studio" and 0 for "Terrell Richard Avedon". The museum's credit line reads like a studio attribution rather than a personal name, which may be why nothing matches.

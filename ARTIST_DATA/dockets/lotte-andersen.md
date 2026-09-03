@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Lotte%20Andersen)
+- [Search Google](https://www.google.com/search?q=Lotte%20Andersen%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found for the British multidisciplinary artist (b. 1989). Every hit is the Danish actress Lotte Andersen — Nightwatch, The Killing, Rita, the Bodil Award nominations, and her marriage to Kim Bodnia. Not counted, but flagging as the closest call: [Ed Atkins](https://en.wikipedia.org/wiki/Ed_Atkins) says Atkins's play Sorcerer (2022) "was performed by Lotte Andersen, Peter Christoffersen and Ida Cæcilie Rasmussen" — a contemporary-art context, but a Copenhagen theatre production with two Danish co-performers, so this is the actress, not the artist. The [Anne Marie Carl-Nielsen](https://en.wikipedia.org/wiki/Anne_Marie_Carl-Nielsen) hit is a Danish book co-author.

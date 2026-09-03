@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Ed%20Salter)
+- [Search Google](https://www.google.com/search?q=Ed%20Salter%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The only "Ed Salter" hit is in [List of Yukon Quest competitors](https://en.wikipedia.org/wiki/List_of_Yukon_Quest_competitors) — a 1987 sled-dog musher from Manley, Alaska, unrelated to this artist. "Ed Salter" + artist returns zero, and no namesake articles exist. With no dates recorded in the docket there is no anchor to widen the search on.

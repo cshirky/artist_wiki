@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=James%20%22Son%20Ford%22%20Thomas)
+- [Search Google](https://www.google.com/search?q=James%20%22Son%20Ford%22%20Thomas%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [List of Delta blues musicians](https://en.wikipedia.org/wiki/List_of_Delta_blues_musicians) — "James Thomas (October 14, 1926 – June 26, 1993). Blues guitarist and singer, Thomas was variously a gravedigger and clay sculptor. Thomas's clay skulls are on display in the Delta Blues Museum, in Clarksdale, Mississippi, and the Highway 61 Blues Museum, in Leland, Mississippi."

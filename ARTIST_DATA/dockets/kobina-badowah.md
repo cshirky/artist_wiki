@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Kobina%20Badowah)
+- [Search Google](https://www.google.com/search?q=Kobina%20Badowah%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Kobina Badowah" returns 0 hits, and the distinctive surname "Badowah" alone also returns 0 hits across all articles. No namesake exists to confuse.

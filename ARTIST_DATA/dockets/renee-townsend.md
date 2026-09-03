@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Renee%20Townsend)
+- [Search Google](https://www.google.com/search?q=Renee%20Townsend%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Sapphire and Crystals](https://en.wikipedia.org/wiki/Sapphire_and_Crystals) — named in the membership roster of the Chicago Black women artists' collective, between Pearlie Taylor and Arlene Turner-Crawford: "…Patricia J. Stewart, Shirley Sullivan, Dorian Sylvain, Pearlie Taylor, Renee Townsend, Arlene Turner-Crawford, Anna McCullough Tyler…"

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Edna%20Williams)
+- [Search Google](https://www.google.com/search?q=Edna%20Williams%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The "Edna Williams" hits are three distinct namesakes, none of them this painter: the jazz trumpeter of the International Sweethearts of Rhythm and Eddie Durham's All-Star Girl Orchestra (also the Vivien Garry Quintet, Noble Sissle recording of "Hey Lawdy Mama", List of all-female bands); a Fair Haven, New York local photographer whose collection the town museum holds; and incidental matches (a 1909 songwriter, a fictional nurse in Ella Joyce's filmography, an Australian foster-parent honouree, a 1920s film-distribution figure). "Edna Williams" + painter returns zero.

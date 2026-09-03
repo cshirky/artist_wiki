@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Alexis%20Peskine)
+- [Search Google](https://www.google.com/search?q=Alexis%20Peskine%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [October Gallery](https://en.wikipedia.org/wiki/October_Gallery) — "Alexis Peskine: Fire Figures", October Gallery, 2020, listed in the gallery's exhibition history

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Chase%20Hall)
+- [Search Google](https://www.google.com/search?q=Chase%20Hall%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. All 25 hits for "Chase Hall" are buildings (Bates, Dartmouth, Rollins, Cal Poly, UNC, the US Coast Guard Academy barracks) or athletes and politicians (Destin Chase Hall, Chase Hall DeCroo, an Ohio Bobcats and an Auburn baseball roster entry), plus incidental "chase. Hall" sentence breaks and the 19th-century publisher Chase & Hall. Narrowing with "painter", "artist painting" (insource) and "Studio Museum" returns nothing for this painter.

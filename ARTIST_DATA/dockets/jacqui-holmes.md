@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jacqui%20Holmes)
+- [Search Google](https://www.google.com/search?q=Jacqui%20Holmes%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Jacqui Holmes" returns 0 fulltext hits and insource:"Jacqui Holmes" returns 0. No namesakes to rule out.

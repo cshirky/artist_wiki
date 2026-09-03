@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jeffrey%20Meris)
+- [Search Google](https://www.google.com/search?q=Jeffrey%20Meris%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Studio Museum in Harlem](https://en.wikipedia.org/wiki/Studio_Museum_in_Harlem) — listed in the artist-in-residence roster: "Jeffrey Meris 2022–23".

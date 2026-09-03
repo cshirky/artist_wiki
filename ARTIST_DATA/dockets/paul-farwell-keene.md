@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Paul%20Farwell%20Keene)
+- [Search Google](https://www.google.com/search?q=Paul%20Farwell%20Keene%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Josephine Bond Hebron](https://en.wikipedia.org/wiki/Josephine_Bond_Hebron) — his mother's article names him as her son: "Hebron and Keene had two sons and two daughters, including artist Paul F. Keene Jr." She ran a Philadelphia funeral home with his father, Paul Farwell Keene Sr., and co-founded the National Association of Negro Business and Professional Women's Clubs.

@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Fred%20Holland)
+- [Search Google](https://www.google.com/search?q=Fred%20Holland%20artist)
+- Search lands on: [Fred Holland](https://en.wikipedia.org/wiki/Fred_Holland) — English cricketer. Rejected by matcher: birth/death years don't match ours; description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [Ishmael Houston-Jones](https://en.wikipedia.org/wiki/Ishmael_Houston-Jones) — co-recipient of a major dance award: "Houston-Jones and Fred Holland shared a 1984 New York Dance and Performance Bessie Award for their work *Cowboys, Dreams and Ladders* performed at The Kitchen."

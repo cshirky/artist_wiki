@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Cleveland%20John%20Bellow)
+- [Search Google](https://www.google.com/search?q=Cleveland%20John%20Bellow%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Gale Fulton Ross](https://en.wikipedia.org/wiki/Gale_Fulton_Ross) — named among the artists she studied under: "she has studied under the guidance of established artists, including Melvin Johnson, at the Vesper George School of Art, Boston; Cleveland Bellow, of the DeYoung Museum, Oakland California; and Pierre Parsus, of France." Mentioned without the middle name; the Oakland/de Young association matches this artist.

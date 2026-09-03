@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Rudy%20Shepherd)
+- [Search Google](https://www.google.com/search?q=Rudy%20Shepherd%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [The Warehouse (Syracuse)](https://en.wikipedia.org/wiki/The_Warehouse_(Syracuse)) — named in the 2007 group show: "Embracing Winter, a group exhibition of knitted sculpture, psychedelic video, photography, and audio and book works by artists Janet Morton, Takeshi Murata, Bruno Munari, Collin Olan, Lisa M. Robinson and Rudy Shepherd, curated by Suparak, was on display from February 13 - March 31, 2007."

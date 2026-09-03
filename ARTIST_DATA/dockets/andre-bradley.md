@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Andre%20Bradley)
+- [Search Google](https://www.google.com/search?q=Andre%20Bradley%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext article search for "Andre Bradley" returns zero hits, as does an insource search for both the plain and accented forms ("Andre Bradley", "André Bradley"). No Wikipedia article is titled with the name either, so there is no namesake to rule out — the photographer (b. 1987) simply has no article-space presence.

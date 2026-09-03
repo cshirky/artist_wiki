@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Simon%20Gouverneur)
+- [Search Google](https://www.google.com/search?q=Simon%20Gouverneur%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Rhythm of Structure](https://en.wikipedia.org/wiki/Rhythm_of_Structure) — in the artist list for the 2004 exhibition "The Mathematical Aesthetic" at Wilmer Jennings Gallery, New York: "Joe Overstreet, John Biggers, Brent Collins, Lisa Corinne Davis, Fred Eversley, Terri Foster, Charles Gaines, Simon Gouverneur, James Little, Al Loving, Vandorn Hinnant, Scott Johnson, Howardena Pindell, John Sims, Kevin Sipp, Al Smith, Joyce Wellman, and Jack White."

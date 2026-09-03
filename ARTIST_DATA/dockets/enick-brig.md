@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Enick%20Brig)
+- [Search Google](https://www.google.com/search?q=Enick%20Brig%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Enick Brig" and insource:"Enick Brig" — zero hits in article space. No namesake articles; the name appears nowhere on English Wikipedia.

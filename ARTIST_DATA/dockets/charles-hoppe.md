@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Charles%20Hoppe)
+- [Search Google](https://www.google.com/search?q=Charles%20Hoppe%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The single hit, [Rancho Cañada de Capay](https://en.wikipedia.org/wiki/Rancho_Ca%C3%B1ada_de_Capay), is an 1840s California land grant purchaser ("the Hoppe tract") — a 19th-century landowner, not this painter. No article is titled with the name.

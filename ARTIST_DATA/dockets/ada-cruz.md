@@ -32,6 +32,12 @@
 
 - None found in art press yet; her museum-education role (MoMA education department since 1994, per MAD bio) suggests institutional sources over press coverage.
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Ada%20Cruz)
+- [Search Google](https://www.google.com/search?q=Ada%20Cruz%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Ada Pilar Cruz" and "Ada Cruz" (fulltext, article namespace). The only Wikipedia article at that title, [Ada Cruz](https://en.wikipedia.org/wiki/Ada_Cruz), is Ada del Carmen Cruz Chavarría, a Chilean football coach/former player — a different person, not this artist.

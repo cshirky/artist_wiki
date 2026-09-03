@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Buraimoh%20Gbadamosi)
+- [Search Google](https://www.google.com/search?q=Buraimoh%20Gbadamosi%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Buraimoh Gbadamosi" returns 0 article-namespace hits, and no article is titled with the name. Two flagged near-misses, neither counted: [Bakare Gbadamosi](https://en.wikipedia.org/wiki/Bakare_Gbadamosi), a Nigerian writer/artist of the same Oshogbo–Mbari Mbayo generation (different given name, later known as Demola Onibonokuta), and the Oshogbo painter Jimoh Buraimoh, whose given name matches this artist's surname. Neither is this docket's artist.

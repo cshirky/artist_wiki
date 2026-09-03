@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Aswuzi%20Smith)
+- [Search Google](https://www.google.com/search?q=Aswuzi%20Smith%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Zero article hits for "Aswuzi Smith" and zero for an insource search on the distinctive given name "Aswuzi" alone, so the name appears nowhere in article space in any pairing.

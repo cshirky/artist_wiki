@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=David%20Fludd)
+- [Search Google](https://www.google.com/search?q=David%20Fludd%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [List of Guggenheim Fellowships awarded in 1998](https://en.wikipedia.org/wiki/List_of_Guggenheim_Fellowships_awarded_in_1998) — listed as a 1998 fellow: "David Fludd | Creative Arts | Fine Arts." Confirmed as this artist — the Guggenheim Foundation's own record is for the painter born in New York City in 1965 who was a Studio Museum in Harlem artist-in-residence in 1992.

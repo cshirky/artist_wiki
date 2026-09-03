@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Lloyd%20Stevens)
+- [Search Google](https://www.google.com/search?q=Lloyd%20Stevens%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. All 13 "Lloyd Stevens" hits are unrelated namesakes: a Utah city councillor, a Newfoundland election candidate (1962, 1966), a South African baseball pitcher (b. 1998), a personal trainer, a 1930 Illinois congressional candidate, a California Democratic primary candidate, and TV/film character names in Home and Away, Ed and Mustang Sally. Nothing for this painter (b. 1940).

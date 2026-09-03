@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Manuel%20Hughes)
+- [Search Google](https://www.google.com/search?q=Manuel%20Hughes%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Emilio Cruz (artist)](https://en.wikipedia.org/wiki/Emilio_Cruz_(artist)) — named as a colleague in the St. Louis Black Artists Group: Cruz "served as director for the visual arts program, which also included painters Oliver Jackson and Manuel Hughes."

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Chinedu%20Felix%20Osuchukwu)
+- [Search Google](https://www.google.com/search?q=Chinedu%20Felix%20Osuchukwu%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Chinedu Felix Osuchukwu" returns 0 hits; so do "Osuchukwu" combined with artist, and the variants "Chinedu Osuchukwu" and "Felix Osuchukwu". The surname appears nowhere in article namespace.

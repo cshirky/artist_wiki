@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Njena%20Surae%20Jarvis)
+- [Search Google](https://www.google.com/search?q=Njena%20Surae%20Jarvis%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Martha Jackson Jarvis](https://en.wikipedia.org/wiki/Martha_Jackson_Jarvis) — named twice as the artist's mother and collaborator: "While her children, Njena and Bernard Jr., were young, Jackson Jarvis continued her studio work" and "She and her daughter Njena Surae Jarvis created Anacostia's Sunrise/Sunset Portals for the 11th Street Bridge Park; the sculpture is made of aluminum steel and glass mosaic."

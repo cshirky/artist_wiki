@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Linda%20Whitaker)
+- [Search Google](https://www.google.com/search?q=Linda%20Whitaker%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Linda Whitaker" returns 0 fulltext hits in article space and there is no article titled with the name. No namesake to rule out.

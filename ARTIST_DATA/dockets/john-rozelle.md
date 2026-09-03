@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=John%20Rozelle)
+- [Search Google](https://www.google.com/search?q=John%20Rozelle%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Left Bank Books (St. Louis)](https://en.wikipedia.org/wiki/Left_Bank_Books_(St._Louis)) — "The painter and collagist John Rozelle exhibited work at Left Bank Books in 1980. The artist created an announcement for his show at the store. Rozelle went on to teach at the School of the Art Institute of Chicago." Matches the docket artist (b. 1944; Studio Museum work *Carthage*, 1989, acrylic and corrugated-board collage). The only other hit is a bibliography co-author, Deborah Rozelle, in [Trauma trigger](https://en.wikipedia.org/wiki/Trauma_trigger).

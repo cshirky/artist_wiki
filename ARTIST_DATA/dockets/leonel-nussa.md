@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Leonel%20L%C3%B3pez-Nussa)
+- [Search Google](https://www.google.com/search?q=Leonel%20L%C3%B3pez-Nussa%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Josignacio](https://en.wikipedia.org/wiki/Josignacio) — quoted in his role as a Cuban art critic on Josignacio's Plastic Paint Medium: García Márquez called it "A revolution inside The Revolution" "while art critic Leonel López-Nussa described it as 'New-Ism.'" The article's reference list also cites a 2017 Radio Enciclopedia piece, "Leonel López-Nussa Exhibition: a confident mosaic about the life of a creator".

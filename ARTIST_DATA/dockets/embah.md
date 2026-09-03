@@ -30,6 +30,12 @@
 - [Trinidad and Tobago Newsday — "Embah: Art that seems artless"](https://newsday.co.tt/2024/10/20/embah-art-that-seems-artless/) (2024)
 - [Trinidad Guardian — "Embah shows off iconic works of art"](https://www.guardian.co.tt/article-6.2.440332.dff95821bf)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Embah)
+- [Search Google](https://www.google.com/search?q=Embah%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Embah" and the artist's given name "Emheyo Bahabba" (0 hits). Every "Embah" hit is the Javanese/Sundanese honorific for an elder — Embah Dalem Arief Muhammad ([Cangkuang](https://en.wikipedia.org/wiki/Cangkuang)), Embah Said Areli Dato Kembang, Embah Kahir of Cimande ([Pencak silat](https://en.wikipedia.org/wiki/Pencak_silat)) — plus a Sarawak Ranger sergeant in the [1946 Birthday Honours](https://en.wikipedia.org/wiki/1946_Birthday_Honours). Nothing on the Trinidadian painter (1937–2015).

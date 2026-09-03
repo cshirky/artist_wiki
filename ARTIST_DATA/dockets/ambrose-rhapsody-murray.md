@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Ambrose%20Rhapsody%20Murray)
+- [Search Google](https://www.google.com/search?q=Ambrose%20Rhapsody%20Murray%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Kathia St. Hilaire](https://en.wikipedia.org/wiki/Kathia_St._Hilaire) — named among St. Hilaire's fellow Forbes 30 Under 30 - Art & Style honorees, "alongside artists Gisela McDaniel, Ambrose Rhapsody Murray, LaRissa Rogers and Akea Brionne."

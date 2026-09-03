@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Yarrow%20Slaps)
+- [Search Google](https://www.google.com/search?q=Yarrow%20Slaps%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Luggage Store Gallery](https://en.wikipedia.org/wiki/Luggage_Store_Gallery) — "In 2013, the 509 Ellis location became the Swim Gallery, directed by artist Yarrow Slaps and Auguste Somers. Swim Gallery showcases and promotes the work primarily" of emerging artists. Sole occurrence of the name on Wikipedia; the 2013 date matches the three 2013 paintings the Studio Museum holds.

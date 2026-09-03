@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=George%20Mingo)
+- [Search Google](https://www.google.com/search?q=George%20Mingo%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "George Mingo" and insource:"George Mingo" — zero article-space hits. No namesake articles; nothing on the artist of the Studio Museum's *Juan De Peraea* (1979).

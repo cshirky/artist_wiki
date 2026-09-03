@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Joseph%20A.%20DePace)
+- [Search Google](https://www.google.com/search?q=Joseph%20A.%20DePace%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Joseph A. DePace" returns 0 article hits; "Joseph DePace" returns 3, all the Canadian dance producer Joe Depace of Loud Luxury (songwriting credits on *Love No More*, Michael Pollack, and the Bebe Rexha song list). Also searched DePace + print/artist — only Flipper drummer Steve DePace, TV director Scott DePace, and the DePace Sports Museum. Nothing for this printmaker.

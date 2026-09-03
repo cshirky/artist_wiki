@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Curtis%20%22Talwst%22%20Santiago)
+- [Search Google](https://www.google.com/search?q=Curtis%20%22Talwst%22%20Santiago%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - Not a mention but flagging as a likely missed match: Wikipedia has an article on this artist under his non-nickname name, [Curtis Santiago](https://en.wikipedia.org/wiki/Curtis_Santiago) — "Curtis Santiago (born 1979, Edmonton, Canada) is a visual artist and dance-rock musician" whose "paintings, installations and sculptures are exhibited internationally." Birth year matches the docket exactly; the article's own references cite "Interview with Curtis Talwst Santiago." If confirmed he should leave the no-Wikipedia pool.

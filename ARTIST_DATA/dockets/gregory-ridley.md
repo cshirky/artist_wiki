@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Gregory%20Ridley)
+- [Search Google](https://www.google.com/search?q=Gregory%20Ridley%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Two Centuries of Black American Art](https://en.wikipedia.org/wiki/Two_Centuries_of_Black_American_Art) — red-linked in the artist roster of David Driskell's landmark 1976 LACMA survey, between John Rhoden and William Edouard Scott: "Marion Perkins, Horace Pippin, James A. Porter, Patrick Reason, John Rhoden, Gregory Ridley, William Edouard Scott, Charles Sebree, Henry Ossawa Tanner, Bill Traylor." The only other hit for the name is the English rock bassist Greg Ridley (1947–2003) of Humble Pie, not this artist.

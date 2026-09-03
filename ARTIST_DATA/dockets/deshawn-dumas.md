@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Deshawn%20Dumas)
+- [Search Google](https://www.google.com/search?q=Deshawn%20Dumas%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Abstract art by African-American artists](https://en.wikipedia.org/wiki/Abstract_art_by_African-American_artists) — listed as one of the artists, sourced to his solo show: "DeShawn Dumas. Holocene Extension. June 22 – August 5, 2017. Ethan Cohen New York."

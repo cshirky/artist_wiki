@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Joyce%20Kalema)
+- [Search Google](https://www.google.com/search?q=Joyce%20Kalema%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Joyce Kalema" returns 0 article hits. Also searched the bare surname with sculptor — only Bangladeshi calligrapher Syful Islam's *Kalema Tayyab* and Ugandan politician Rhoda Kalema in a deaths list. Nothing for the sculptor of the Studio Museum's 2012 garden-fence-and-plaster work.

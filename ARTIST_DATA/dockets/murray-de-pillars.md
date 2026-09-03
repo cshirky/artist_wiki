@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Murray%20De%20Pillars)
+- [Search Google](https://www.google.com/search?q=Murray%20De%20Pillars%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - Note for human review: this artist DOES have his own Wikipedia article, under the museum's alternate spelling — [Murry DePillars](https://en.wikipedia.org/wiki/Murry_DePillars), "a Chicago-born artist and educator and a member of AfriCOBRA", dates 1938–2008, matching this docket exactly. The docket's premise (no article of his own) is wrong; the name should likely go into MANUAL_WIKI_MATCHES.

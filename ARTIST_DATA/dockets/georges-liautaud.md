@@ -32,6 +32,12 @@
 - [SFO Museum exhibition essay on Haitian metal sculpture](https://www.sfomuseum.org/exhibitions/haitian-metal-sculpture) — historical overview centering Liautaud
 - Little contemporary press coverage found online; most literature is in exhibition catalogs and books on Haitian art (e.g. on the Croix-des-Bouquets/Noailles workshops). Candidate for library research rather than web sourcing.
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Georges%20Liautaud)
+- [Search Google](https://www.google.com/search?q=Georges%20Liautaud%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Magiciens de la terre](https://en.wikipedia.org/wiki/Magiciens_de_la_terre) — listed among the artists in the landmark 1989 Centre Pompidou exhibition: "Kane Kwei (Ghana), Boujemaâ Lakhdar (Morocco), Georges Liautaud (Haiti), Felipe Linares (Mexico), Richard Long (UK), Esther Mahlangu (South Africa)."

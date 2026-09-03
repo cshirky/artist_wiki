@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Russell%20M.%20Hamilton)
+- [Search Google](https://www.google.com/search?q=Russell%20M.%20Hamilton%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Zero fulltext hits for "Russell M. Hamilton". The unqualified "Russell Hamilton" search returns only the namesakes ruled out in the russell-hamilton docket (singer-songwriter b. 1969, naval officer Russell Hamilton McBean, Australian MP Garth Russell Hamilton, the Hamilton-Russell peerage) plus reversed co-author citations. Note that this docket and russell-hamilton.md may be the same artist entered twice by the museum.

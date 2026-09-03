@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Unidentified%20Artist)
+- [Search Google](https://www.google.com/search?q=Unidentified%20Artist%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - Not a person — this is the museum's placeholder credit line for four unattributed photographs, so there is nothing to match. The 59 fulltext hits for "unidentified artist" are all generic uses of the phrase in other museums' catalogue records (Zoopraxiscope, Ten Thousand Miles along the Yellow River, Master of the 1540s, and similar). No search should be repeated here.

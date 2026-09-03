@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Khalif%20Kelly)
+- [Search Google](https://www.google.com/search?q=Khalif%20Kelly%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Khalif Kelly" returns 0 fulltext hits and there is no article titled with the name. No namesake to rule out.

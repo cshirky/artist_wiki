@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Estella%20Conwill%20Majozo)
+- [Search Google](https://www.google.com/search?q=Estella%20Conwill%20Majozo%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Houston Conwill](https://en.wikipedia.org/wiki/Houston_Conwill) — identified in the sculptor's family background: "His sister Estella Conwill Majozo is an author, poet, and professor."

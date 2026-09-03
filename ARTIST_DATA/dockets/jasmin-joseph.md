@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jasmin%20Joseph)
+- [Search Google](https://www.google.com/search?q=Jasmin%20Joseph%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Holy Trinity Cathedral, Port-au-Prince](https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral,_Port-au-Prince) — named among the painters of the cathedral's fourteen murals: "painted by some of the best-known Haitian painters of the 20th century, including Philomé Obin, Castera Bazile, Rigaud Benoit, Gabriel Leveque, Adam Leontus, Wilson Bigaud, Jasmin Joseph, and Préfete Dufaut", finished 1950–51 under DeWitt Peters and Selden Rodman of the Centre d'Art.

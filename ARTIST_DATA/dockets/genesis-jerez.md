@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Genesis%20Jerez)
+- [Search Google](https://www.google.com/search?q=Genesis%20Jerez%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Genesis Jerez" and insource:"Genesis Jerez" — zero article-space hits. No namesake articles; nothing on this Bronx-based painter (b. 1993).

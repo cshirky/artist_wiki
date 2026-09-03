@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Robert%20Reid&fulltext=1)
+- [Search Google](https://www.google.com/search?q=Robert%20Reid%20artist)
+- Review notes: Search redirected to a disambiguation page (https://en.wikipedia.org/wiki/Robert_Reid) with no matching artist entry; link updated to show full-text search results.
+
 ## Wikipedia mentions (up to 5)
 
 - [Betty Blayton](https://en.wikipedia.org/wiki/Betty_Blayton) — named in the artist list for the 1968-69 touring "Contemporary Black Artists" exhibition that closed at the San Francisco Museum of Art: "…Norman Lewis, Tom Lloyd, Richard Mayhew, Earl Miller, Robert Reid, Betye Saar, Thomas Sills, Hughie Lee-Smith, Russ Thompson…"

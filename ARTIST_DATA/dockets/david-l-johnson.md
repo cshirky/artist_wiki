@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=David%20L.%20Johnson)
+- [Search Google](https://www.google.com/search?q=David%20L.%20Johnson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [2026 Whitney Biennial](https://en.wikipedia.org/wiki/2026_Whitney_Biennial) — listed among the 56 participating artists: "Cooper Jacoby, David L. Johnson, kekahi wahi…" Confirmed as this artist: the Whitney's b. 1993 New York artist whose Biennial piece Rule removes code-of-conduct signage from privately owned public spaces, and whose work is in the Studio Museum's collection.

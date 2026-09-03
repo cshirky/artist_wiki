@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Allen%20Stringfellow)
+- [Search Google](https://www.google.com/search?q=Allen%20Stringfellow%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Verna Hart](https://en.wikipedia.org/wiki/Verna_Hart) — listed in the roster for the group exhibition "Seeing Jazz: A Tribute to the Masters and Pittsburgh Jazz Legends", Manchester Craftsmen's Guild, Pittsburgh, 2009: "…Danny Simmons, Alexandria Smith, George Smith, Chuck Stewart, Allen Stringfellow, Ann Tanksley, Habib Tiwoni…"

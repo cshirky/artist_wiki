@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Stephanie%20Weaver)
+- [Search Google](https://www.google.com/search?q=Stephanie%20Weaver%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Only 2 article hits for "Stephanie Weaver", both citation bylines by a TV-recap journalist of that name (Domino Masters, The Masked Singer season 6). No namesake articles exist, and "Stephanie Weaver" plus artist/painter returns 0 hits.

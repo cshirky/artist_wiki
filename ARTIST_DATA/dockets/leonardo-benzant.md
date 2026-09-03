@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Leonardo%20Benzant)
+- [Search Google](https://www.google.com/search?q=Leonardo%20Benzant%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Leonardo Benzant" returns 0 hits; the surname "Benzant" alone returns only a guitarist (Eric Benzant-Feldra), a Dominican Pan Am Games athlete (Kenia Benzant Perez) and a journalist byline (Yamilka Benzant). Nothing for this artist (b. 1972).

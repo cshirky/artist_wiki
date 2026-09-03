@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Terry%20Boddie)
+- [Search Google](https://www.google.com/search?q=Terry%20Boddie%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Nicole Awai](https://en.wikipedia.org/wiki/Nicole_Awai) — described as her collaborator on the 2001 installation Panyard: "Ex-Trinidadians Nicole Awai and Terry Boddie (re)envision it in a Brooklyn NY gallery using elements of drawing, photography, sculpture", shown at FiveMyles Gallery, Brooklyn.

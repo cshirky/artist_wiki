@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=James%20Everett%20Stanley)
+- [Search Google](https://www.google.com/search?q=James%20Everett%20Stanley%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "James Everett Stanley" returns 0 fulltext hits and insource:"James Everett Stanley" returns 0. No namesakes to rule out.

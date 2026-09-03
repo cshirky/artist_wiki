@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Max%20Petrus)
+- [Search Google](https://www.google.com/search?q=Max%20Petrus%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Max Petrus" returns 0 article-namespace hits and no article carries the name in any form. No namesake to rule out.

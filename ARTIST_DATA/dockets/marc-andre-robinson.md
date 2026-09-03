@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Marc%20Andre%20Robinson)
+- [Search Google](https://www.google.com/search?q=Marc%20Andre%20Robinson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Rhizome (organization)](https://en.wikipedia.org/wiki/Rhizome_(organization)) — listed among the contemporary artists paired with technologists in Rhizome's Seven on Seven conference at the New Museum: "Evan Roth, Aaron Koblin, Monica Narula, Ryan Trecartin, Tauba Auerbach, Marc Andre Robinson, Kristin Lucas…"

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jabu%20Arnell)
+- [Search Google](https://www.google.com/search?q=Jabu%20Arnell%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Berlin Biennale](https://en.wikipedia.org/wiki/Berlin_Biennale) — in the participant list for the 10th Berlin Biennale (2018): "…Portia Zvavahera, Sam Samiee, Sara Haq, Simone Leigh, Sinethemba Twalo and Jabu Arnell, Sondra Perry, Tessa Mars, Thierry Oussou, Tony Cokes…" The South African artist, shown as a collaborative pair with Sinethemba Twalo; consistent with this docket's sculptor. Only fulltext hit for the name.

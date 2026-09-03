@@ -34,6 +34,12 @@
 - Artnet News — named her one of five artists redefining New York's art scene (Feb 2024); direct URL not yet located
 - Artforum — "must see" listing for the 2022 HESSE FLATOW show; direct URL not yet located
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=sonia%20louise%20davis)
+- [Search Google](https://www.google.com/search?q=sonia%20louise%20davis%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Studio Museum in Harlem](https://en.wikipedia.org/wiki/Studio_Museum_in_Harlem) — listed in the museum's artist-in-residence table: "Sonia Louise Davis | 2023–24", between William Cordova (2004–05) and Louis Delsarte (1979–80).

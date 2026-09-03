@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Michelle%20Talibah)
+- [Search Google](https://www.google.com/search?q=Michelle%20Talibah%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Michelle Talibah" returns 0 article-namespace hits. Searching "Talibah" alone returns 23 unrelated people — the Toronto singer SATE (Saidah Baba Talibah), filmmaker Talibah Lateefah Newman, Barbadian para-badminton athlete Talibah Davis, journalist Talibah Chikwendu — none this sculptor (b. 1954).

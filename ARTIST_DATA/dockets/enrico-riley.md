@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Enrico%20Riley)
+- [Search Google](https://www.google.com/search?q=Enrico%20Riley%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [List of Guggenheim Fellowships awarded in 2008](https://en.wikipedia.org/wiki/List_of_Guggenheim_Fellowships_awarded_in_2008) — listed (as a red link) among the fine arts fellows: "Enrico Riley, Artist, Norwich, Vermont; Senior Lecturer and Area Head of Painting" at Dartmouth College.

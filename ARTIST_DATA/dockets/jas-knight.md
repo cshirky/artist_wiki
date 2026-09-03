@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jas%20Knight)
+- [Search Google](https://www.google.com/search?q=Jas%20Knight%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The single fulltext hit is [George "Spanky" McCurdy](https://en.wikipedia.org/wiki/George_%22Spanky%22_McCurdy), where "Jas Knight" is the credited artist on a 2009 gospel album (*The Psalter*) in a drummer's discography table — a musician, not this painter. Also searched "Jas Knight" + painter (0 hits) and "Jasmine Knight" + artist (only a Jackée Harry filmography role). Nothing for the Studio Museum portrait painter whose works here are *A Conversation*, *Young Woman Reading*, and *Summer*.

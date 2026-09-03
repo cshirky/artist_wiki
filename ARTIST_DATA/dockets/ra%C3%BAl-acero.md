@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Ra%C3%BAl%20Acero)
+- [Search Google](https://www.google.com/search?q=Ra%C3%BAl%20Acero%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Raúl Acero" and "Raul Acero" both return 0 fulltext hits, and insource searches for either spelling return 0. No articles are titled with the name and no namesake exists to confuse it with — the name is simply absent from Wikipedia.

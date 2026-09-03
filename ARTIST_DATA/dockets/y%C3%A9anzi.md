@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Y%C3%A9anzi)
+- [Search Google](https://www.google.com/search?q=Y%C3%A9anzi%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext and insource searches for both "Yéanzi" and the unaccented "Yeanzi" return zero article-namespace hits, as do topical searches for an Ivorian contemporary artist. No namesake risk — the name simply does not appear on English Wikipedia.

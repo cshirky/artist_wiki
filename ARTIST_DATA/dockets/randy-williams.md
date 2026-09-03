@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Randy%20Williams)
+- [Search Google](https://www.google.com/search?q=Randy%20Williams%20artist)
+- Search lands on: [Randy Williams](https://en.wikipedia.org/wiki/Randy_Williams) — American athletics competitor, long jumper. Rejected by matcher: description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Randy Williams" has 370 fulltext hits, essentially all the 1972 Olympic long-jump champion Randy Williams (b. 1953), who holds the article at [Randy Williams](https://en.wikipedia.org/wiki/Randy_Williams) and generates the track-and-field roster hits; the rest are the baseball pitcher Randy Williams (b. 1975), the DJ R Dub!, a Keiretsu Forum founder, a Kansas State quarterback and a Big Tent Revival guitarist — see [Randy Williams (disambiguation)](https://en.wikipedia.org/wiki/Randy_Williams_(disambiguation)). Searched with Studio Museum, conceptual artist, sculpture/Bronx, and African American artist — nothing for this sculptor (b. 1947), who is also absent from List of African-American artists.

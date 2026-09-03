@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Feburary%20James)
+- [Search Google](https://www.google.com/search?q=Feburary%20James%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched the docket spelling "Feburary James" (0 hits, including insource) and the artist's actual spelling "February James" — all 241 insource hits are date-plus-name adjacency in year/timeline articles ("22 February – James Barry, Irish painter", "2 February – James Joyce", NZ election tables, etc.). No article, and no mention, of the Los Angeles-based painter.

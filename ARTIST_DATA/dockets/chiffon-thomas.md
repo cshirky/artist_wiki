@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Chiffon%20Thomas)
+- [Search Google](https://www.google.com/search?q=Chiffon%20Thomas%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Chiffon Thomas" returns 0 article-namespace hits, confirmed on a second pass. The name is distinctive enough that no namesake disambiguation is needed.

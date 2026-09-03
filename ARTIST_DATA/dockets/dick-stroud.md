@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Dick%20Stroud)
+- [Search Google](https://www.google.com/search?q=Dick%20Stroud%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The single "Dick Stroud" hit is in [Pat Straub](https://en.wikipedia.org/wiki/Pat_Straub) and refers to her brother, the founder of the Stroud Water Research Center — a Pennsylvania freshwater-research philanthropist, not this 1940–2015 artist. "Dick Stroud" + artist and + 1940 both return zero. No namesake articles exist.

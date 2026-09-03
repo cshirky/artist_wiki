@@ -28,6 +28,12 @@
 
 - None found in reputable press; coverage is gallery bios and auction listings (excluded per source rules). Candidate for Haitian art literature (books on Jacmel carnival/papier-mâché traditions).
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Michel%20Sivnil)
+- [Search Google](https://www.google.com/search?q=Michel%20Sivnil%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found under either spelling. Fulltext searches for "Michel Sivnil", "Michel Sinvil", the bare surname "Sinvil", and "Sinvil Jacmel" all return 0 article-namespace hits; Wikipedia has no article on the Jacmel papier-mâché tradition that names him. No namesake exists.

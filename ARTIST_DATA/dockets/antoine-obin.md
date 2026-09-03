@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Antoine%20Obin)
+- [Search Google](https://www.google.com/search?q=Antoine%20Obin%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Philomé Obin](https://en.wikipedia.org/wiki/Philom%C3%A9_Obin) — named as a son and heir of the Cap-Haitian school: Obin "influenced many artists in the north of Haiti… Among painters of the 'Cap-Haitian school', are Obin's brother Sénèque (1896–1972), and several of his children including Antoine Obin, Télémaque Obin, grandchildren such as Claude Obin, Michaëlle Obin…"

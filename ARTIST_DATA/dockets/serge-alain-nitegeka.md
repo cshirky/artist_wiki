@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Serge%20Alain%20Nitegeka)
+- [Search Google](https://www.google.com/search?q=Serge%20Alain%20Nitegeka%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [National pavilions at the Venice Biennale](https://en.wikipedia.org/wiki/National_pavilions_at_the_Venice_Biennale) — listed in the South African pavilion's 2015 artist roster: "Willem Boshoff, Haroon Gunn-Salie, Angus Gibson, Mark Lewis, Gerald Machona, Mohau Modisakeng, Nandipha Mntambo, Brett Murray, Serge Alain Nitegeka, Jo Ratcliffe, Robin Rhode…"

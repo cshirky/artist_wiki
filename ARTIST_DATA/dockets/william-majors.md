@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=William%20Majors)
+- [Search Google](https://www.google.com/search?q=William%20Majors%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Spiral (arts alliance)](https://en.wikipedia.org/wiki/Spiral_(arts_alliance)) — listed as a member of the 1963 African-American artists' collective: "William Majors - drawing, painting, paper collages, 3D canvases."

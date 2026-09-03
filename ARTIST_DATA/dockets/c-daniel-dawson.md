@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=C.%20Daniel%20Dawson)
+- [Search Google](https://www.google.com/search?q=C.%20Daniel%20Dawson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Kamoinge Workshop](https://en.wikipedia.org/wiki/Kamoinge_Workshop) — joined the Black photographers' collective in 1972: "the first female member to join the collective was Ming Smith, who joined in 1972—also in that year C. Daniel Dawson became a member." He is also in the article's roster of the group's 30 members, and co-curated its 2007 exhibition "Revealing the Face of Katrina" at the HP Gallery at Calumet Photo, NY, with Radcliffe Roye, Russell Frederick and John Pinderhughes.

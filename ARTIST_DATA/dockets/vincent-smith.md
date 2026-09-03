@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Vincent%20Smith)
+- [Search Google](https://www.google.com/search?q=Vincent%20Smith%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - Correction to this docket's premise — this artist appears to have his own Wikipedia article at [Vincent D. Smith](https://en.wikipedia.org/wiki/Vincent_D._Smith): "Vincent DaCosta Smith (December 12, 1929 – December 27, 2003) was an American artist, painter, printmaker and teacher... known for his depictions of black life", with a 1974 solo show at the Studio Museum in Harlem. Dates match this docket exactly; worth a human check before this stays in the no-Wikipedia pool.

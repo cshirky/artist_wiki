@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Appau%20Junior%20Boakye-Yiadom)
+- [Search Google](https://www.google.com/search?q=Appau%20Junior%20Boakye-Yiadom%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Appau Junior Boakye-Yiadom" returns zero hits. The surname "Boakye-Yiadom" has 57 article hits, all unrelated Ghanaians — politicians Anthony and Patrick Boakye-Yiadom, footballers Nana and Richmond Boakye-Yiadom, journalist Nana Boakye-Yiadom, highlife musician Kofi B — and an insource search on the distinctive given name "Appau" turns up only Ghanaian judges, footballers and academic co-authors. No article-space presence for the British-Ghanaian artist (b. 1984).

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=James%20Denmark)
+- [Search Google](https://www.google.com/search?q=James%20Denmark%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Betty Blayton](https://en.wikipedia.org/wiki/Betty_Blayton) — in her exhibition history for the six-venue touring show 30 Contemporary Black Artists (Minneapolis Institute of Arts, October 1968; San Francisco Museum of Art, November 1968): the group "included Mahler B. Ryder, Jacob Lawrence, Raymond Saunders, Emma Amos, Benny Andrews, Romare Bearden, Betty Blayton, George Carter, Floyd Coleman, Emilio Cruz, James Denmark, Avel de Knight, Reginald Gammon, Sam Gilliam…"

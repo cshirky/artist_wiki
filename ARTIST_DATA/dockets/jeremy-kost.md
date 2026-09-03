@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Jeremy%20Kost)
+- [Search Google](https://www.google.com/search?q=Jeremy%20Kost%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Ataui Deng](https://en.wikipedia.org/wiki/Ataui_Deng) — credited as the photographer/filmmaker covering her 2008 runway debut: "She was filmed by Jeremy Kost backstage at the Zac Posen show for New York magazine." This is the fashion-world Polaroid photographer of the docket (b. 1977); it is the only "Jeremy Kost" hit on Wikipedia and there are no namesakes.

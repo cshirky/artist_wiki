@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Kayode%20Ojo)
+- [Search Google](https://www.google.com/search?q=Kayode%20Ojo%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Powder Haven](https://en.wikipedia.org/wiki/Powder_Haven) — listed among artists commissioned for the project: "Gerard & Kelly, Susan Philipsz, Nancy Holt, Nobuo Sekine, Kayode Ojo, EJ Hill, James Turrell, Bruce Nauman, Jenny Holzer, Arthur Jafa…"

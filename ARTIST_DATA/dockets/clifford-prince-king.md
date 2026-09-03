@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Clifford%20Prince%20King)
+- [Search Google](https://www.google.com/search?q=Clifford%20Prince%20King%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Track 16 Gallery](https://en.wikipedia.org/wiki/Track_16_Gallery) — in the Los Angeles gallery's exhibition history: "2020: Rakeem Cunningham and Clifford Prince King, *INSTALLATION #000000*."

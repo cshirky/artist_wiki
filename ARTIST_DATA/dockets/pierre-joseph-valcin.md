@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Pierre-Joseph%20Valcin)
+- [Search Google](https://www.google.com/search?q=Pierre-Joseph%20Valcin%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Gerard Valcin](https://en.wikipedia.org/wiki/Gerard_Valcin) — the Haitian painter's article names him as family: "His half-brother Pierre-Joseph Valcin was also a painter," cited to a Haitian-art gallery page of his paintings; the nephew Favrange Valcin (Valcin II) also painted.

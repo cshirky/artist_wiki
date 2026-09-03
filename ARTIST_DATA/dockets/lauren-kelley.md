@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Lauren%20Kelley)
+- [Search Google](https://www.google.com/search?q=Lauren%20Kelley%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Studio Museum in Harlem](https://en.wikipedia.org/wiki/Studio_Museum_in_Harlem) — listed in the artists-in-residence table: "Lauren Kelley | 2009–10".

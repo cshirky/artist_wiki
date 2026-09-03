@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Richard%20Lewis)
+- [Search Google](https://www.google.com/search?q=Richard%20Lewis%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Richard Lewis" returns 1291 hits dominated by namesakes: Richard Lewis (comedian), Richard Lewis (tenor), Richard Lewis (journalist, esports), Richard Lewis (sports administrator), two Anglican bishops, a Dean of Wells, a Canadian mayor, plus middle-name matches (Rick Springfield, Dick Thornburgh, Richard L. Neuberger). Checked the [Richard Lewis](https://en.wikipedia.org/wiki/Richard_Lewis) disambiguation page and a "Richard Lewis artist Studio Museum" search — no visual artist born 1966.

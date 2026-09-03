@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Michael%20Bramwell)
+- [Search Google](https://www.google.com/search?q=Michael%20Bramwell%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Both "Michael Bramwell" hits are other people: a cast member of the London musical [Let It Be](https://en.wikipedia.org/wiki/Let_It_Be_(musical)), and Frederick Michael Bramwell, a 1997 Deputy of the [City of London Corporation](https://en.wikipedia.org/wiki/City_of_London_Corporation). Neither is this artist, and no article is titled with the name.

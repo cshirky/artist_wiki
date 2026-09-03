@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=John%20Bankston)
+- [Search Google](https://www.google.com/search?q=John%20Bankston%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Freestyle Exhibition](https://en.wikipedia.org/wiki/Freestyle_Exhibition) — a participating artist in the Studio Museum in Harlem's 2001 *Freestyle*, with his work described in the article body: "John Bankston's fairy-tale scenes of a gay black man's progress."

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Adolfo%20Nadal%20Walcot)
+- [Search Google](https://www.google.com/search?q=Adolfo%20Nadal%20Walcot%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found in article space. He appears as a red-linked (no-article) name on two `Wikipedia:Meetup/Black Lunch Table` project pages — an edit-a-thon's target list of African-diaspora artists lacking Wikipedia coverage — which isn't a substantive mention.

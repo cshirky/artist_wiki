@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Wendy%20Wilson)
+- [Search Google](https://www.google.com/search?q=Wendy%20Wilson%20artist)
+- Search lands on: [Wendy Wilson](https://en.wikipedia.org/wiki/Wendy_Wilson) — American pop singer (born 1969). Rejected by matcher: description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [Benjamin Leroy Wigfall](https://en.wikipedia.org/wiki/Benjamin_Leroy_Wigfall) — named in the roster of a 1978 print exhibit of 20 Black artists at Spectrum IV Gallery, New Rochelle, "listed among the country's top African American artists, including Emma Amos, Benny Andrews, Camille Billops, Robert Blackburn … Sharon Sutton, Betty Blayton, John Wilson and Wendy Wilson."

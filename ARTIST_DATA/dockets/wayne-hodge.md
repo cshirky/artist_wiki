@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Wayne%20Hodge)
+- [Search Google](https://www.google.com/search?q=Wayne%20Hodge%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Frequency Exhibition](https://en.wikipedia.org/wiki/Frequency_Exhibition) — listed among the 35 emerging Black artists in the Studio Museum in Harlem's 2005–06 "Frequency" show: "Film by Wayne Hodge: Doppelganger I, 2004; Doppelganger II (Body and Soul), 2005."

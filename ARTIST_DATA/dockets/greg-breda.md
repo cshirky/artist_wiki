@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Greg%20Breda)
+- [Search Google](https://www.google.com/search?q=Greg%20Breda%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Greg Breda" returns 0 hits and insource:"Greg Breda" returns 0; the surname Breda is otherwise only a Dutch place name on Wikipedia. No namesakes to rule out.

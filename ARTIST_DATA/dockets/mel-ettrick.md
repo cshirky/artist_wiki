@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Mel%20Ettrick)
+- [Search Google](https://www.google.com/search?q=Mel%20Ettrick%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Mel Ettrick" returns 0 article-namespace hits and no article is titled with the name. Ettrick on Wikipedia is a Scottish place name; nothing attaches to a person of this name.

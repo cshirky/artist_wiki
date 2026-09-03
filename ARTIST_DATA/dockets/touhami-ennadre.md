@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Touhami%20Ennadre)
+- [Search Google](https://www.google.com/search?q=Touhami%20Ennadre%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Documenta11](https://en.wikipedia.org/wiki/Documenta11) — listed among the exhibiting artists of the 2002 Kassel edition, between Maria Eichhorn and Cerith Wyn Evans.

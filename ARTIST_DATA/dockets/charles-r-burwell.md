@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Charles%20R.%20Burwell)
+- [Search Google](https://www.google.com/search?q=Charles%20R.%20Burwell%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Ellen Powell Tiberino](https://en.wikipedia.org/wiki/Ellen_Powell_Tiberino) — among the artists in the Philadelphia Museum of Art's 2000 group show of prints and drawings by African Americans: "Other artists represented included Samuel J. Brown Jr., Charles Burwell, Quentin Morris, Howardena Pindell, Charles Searles, Humbert Howard, Raymond Steth and Dox Thrash."

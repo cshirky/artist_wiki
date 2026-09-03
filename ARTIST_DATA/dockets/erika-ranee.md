@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Erika%20Ranee)
+- [Search Google](https://www.google.com/search?q=Erika%20Ranee%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Shinique Smith](https://en.wikipedia.org/wiki/Shinique_Smith) — named in the artist list for *Elsewhere*, a group exhibition Smith curated at Saltworks Gallery, Atlanta: "works by artists: Marcus Morales, Jane Benson, Christine Bailey, Justin Anderson, Erika Ranee, Sean Ryan, Mickalene Thomas and Jennie C. Jones."

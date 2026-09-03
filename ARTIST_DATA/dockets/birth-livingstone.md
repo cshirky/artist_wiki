@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Birth%20Livingstone)
+- [Search Google](https://www.google.com/search?q=Birth%20Livingstone%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The only 2 article hits for "Birth Livingstone" are infobox false positives — "Place of birth: Livingstone" for Zambian footballers [Jani Simulambo](https://en.wikipedia.org/wiki/Jani_Simulambo) and [Winston Kalengo](https://en.wikipedia.org/wiki/Winston_Kalengo) — and an insource search for the exact string returns zero. The name appears nowhere in article space as a person.

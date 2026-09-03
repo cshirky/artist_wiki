@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Alteronce%20Gumby)
+- [Search Google](https://www.google.com/search?q=Alteronce%20Gumby%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Bomb (magazine)](https://en.wikipedia.org/wiki/Bomb_(magazine)) — named as an interviewer in the magazine's Oral History Project, which "has staged one-on-one interviews with New York City-based visual artists of the African descent": "…Terry Adkins by Calvin Reid, Stanley Whitney by Alteronce Gumby, Gerald Jackson by Stanley Whitney…"

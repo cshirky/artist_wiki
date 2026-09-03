@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Bri%20Williams)
+- [Search Google](https://www.google.com/search?q=Bri%20Williams%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Puppies Puppies](https://en.wikipedia.org/wiki/Puppies_Puppies) — on Jade Kuriki Olivo's practice: "Her work focuses on frequent collaboration, especially with other queer and trans artists such as Bri Williams and Elliot Reed."

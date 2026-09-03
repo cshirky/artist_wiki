@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Kay%20Hassan)
+- [Search Google](https://www.google.com/search?q=Kay%20Hassan%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Jack Shainman Gallery](https://en.wikipedia.org/wiki/Jack_Shainman_Gallery) — listed among artists the gallery has worked with, cited to ArtNews: "'It Gave Us Hope': Kay Hassan on Jazz During Apartheid, and His New Show at Jack Shainman" (2014).

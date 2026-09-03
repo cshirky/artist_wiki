@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Andile%20Dyalvane)
+- [Search Google](https://www.google.com/search?q=Andile%20Dyalvane%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Zizipho Poswa](https://en.wikipedia.org/wiki/Zizipho_Poswa) — named as her studio partner: "She operates a studio called Imiso Ceramics with artist Andile Dyalvane."

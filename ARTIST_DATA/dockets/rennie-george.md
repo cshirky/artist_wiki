@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Rennie%20George)
+- [Search Google](https://www.google.com/search?q=Rennie%20George%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. All 29 fulltext hits are the reversed name "Rennie, George" in citation footnotes (the British engineer/agriculturalist/sculptor George Rennie), plus footballers (a J. Rennie and a George Andall in 2017 Caribbean Cup qualification) and clergy lists. The [George Rennie](https://en.wikipedia.org/wiki/George_Rennie) title is a disambiguation page. An insource:"Rennie George" search returns only the same reversed-citation artifacts.

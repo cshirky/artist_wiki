@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Lunga%20Kama)
+- [Search Google](https://www.google.com/search?q=Lunga%20Kama%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Absa L'Atelier Art Competition](https://en.wikipedia.org/wiki/Absa_L%27Atelier_Art_Competition) — listed in the results table as one of that year's Merit Award winners: "Christiaan Hattingh, Lunga Kama, Alhyrian Laue and Antonia Steyn." South African art prize, matching this artist's origin and photographic practice; no other Lunga Kama exists on Wikipedia.

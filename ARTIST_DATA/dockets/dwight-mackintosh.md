@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Dwight%20Mackintosh)
+- [Search Google](https://www.google.com/search?q=Dwight%20Mackintosh%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Luboš Plný](https://en.wikipedia.org/wiki/Lubo%C5%A1_Pln%C3%BD) — named as a co-exhibitor in the Czech artist's exhibition list: "Anatomia Metamorphosis. Fernand Desmoulin, Dwight Mackintosh & Luboš Plný. Institut Français d'Istanbul, Istanbul," 2010. The art brut context and the unique name match the docket's 1906–1999 artist (the Creative Growth Art Center draftsman); no other Dwight Mackintosh appears on Wikipedia.

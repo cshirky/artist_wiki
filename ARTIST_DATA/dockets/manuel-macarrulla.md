@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Manuel%20Macarrulla)
+- [Search Google](https://www.google.com/search?q=Manuel%20Macarrulla%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Manuel Macarrulla" returns 0 article-namespace hits. A surname search for "Macarrulla" returns only Lisandro/Lizandro Macarrulla (b. 1956), a Dominican businessman and government minister, plus the pages that list him (Lisandro, Italian Dominicans, 2010 Haiti earthquake response) — a different person, not this painter (b. 1952).

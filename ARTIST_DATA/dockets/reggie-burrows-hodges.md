@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Reggie%20Burrows%20Hodges)
+- [Search Google](https://www.google.com/search?q=Reggie%20Burrows%20Hodges%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Maine College of Art & Design](https://en.wikipedia.org/wiki/Maine_College_of_Art_%26_Design) — listed twice: under "Notable Alumni, Faculty, and Visiting Artists" ("Vivian Beer '00, Anne Buckwalter MFA '12, Reggie Burrows Hodges, Natasha Durham, Jeremy Frey…") and among "notable past participating artists" in the college's annual scholarship art sale, alongside Kathy Bradford, Daniel Minter, and William Wegman.

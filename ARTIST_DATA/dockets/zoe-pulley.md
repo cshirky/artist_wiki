@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Zo%C3%AB%20Pulley)
+- [Search Google](https://www.google.com/search?q=Zo%C3%AB%20Pulley%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Studio Museum in Harlem](https://en.wikipedia.org/wiki/Studio_Museum_in_Harlem) — listed in the museum's artists-in-residence table: "Zoe Pulley | 2023–24," alongside Malcolm Peacock and Devin N. Morris.

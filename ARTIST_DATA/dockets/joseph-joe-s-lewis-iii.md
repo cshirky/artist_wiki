@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Joseph%20%28%22Joe%22%29%20S.%20Lewis%20III)
+- [Search Google](https://www.google.com/search?q=Joseph%20%28%22Joe%22%29%20S.%20Lewis%20III%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Fashion Moda](https://en.wikipedia.org/wiki/Fashion_Moda) — named as a co-director of the South Bronx alternative space: founder Stephen Eins "was soon joined by artist, poet and musician, Joe Lewis and William Scott… as co-directors"; later, "Joe Lewis left Fashion Moda in 1982, but it continued a program of exhibitions until its official closing in 1993."

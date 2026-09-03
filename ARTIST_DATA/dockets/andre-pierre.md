@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Andre%20Pierre)
+- [Search Google](https://www.google.com/search?q=Andre%20Pierre%20artist)
+- Search lands on: [Andre Pierre](https://en.wikipedia.org/wiki/Andre_Pierre) — American politician. Rejected by matcher: description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [Haitian art](https://en.wikipedia.org/wiki/Haitian_art) — listed among the movement's Vodou-influenced painters: artists "often were influenced by vaudou and include: André Pierre, Hector Hyppolite, Castera Bazile, Wilson Bigaud and Rigaud Benoit."

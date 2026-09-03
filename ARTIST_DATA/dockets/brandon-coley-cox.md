@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Brandon%20Coley%20Cox)
+- [Search Google](https://www.google.com/search?q=Brandon%20Coley%20Cox%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search on "Brandon Coley Cox" returns 0 article-namespace hits; "Coley Cox" also returns 0, and a broadened "Brandon Cox" + artist/painter/Harlem search surfaces only unrelated Harlem Renaissance articles. No namesake article exists under any form of the name.

@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Larry%20Potter)
+- [Search Google](https://www.google.com/search?q=Larry%20Potter%20artist)
+- Search lands on: [Legal disputes over the Harry Potter series](https://en.wikipedia.org/wiki/Legal_disputes_over_the_Harry_Potter_series) — Since first coming to wide notice in the late 1990s, the Harry Potter book series by. Rejected by matcher: description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [Herbert Gentry](https://en.wikipedia.org/wiki/Herbert_Gentry) — Potter appears three times as one of Gentry's closest Paris circle: "in 1953 he returned to Paris on the same boat as two painters who would become important friends: Beauford Delaney and Larry Potter"; "he and Larry Potter congregated with African-American writers Chester Himes, Ollie Harrington, among others at the Café Tournon"; and in 1964 at Den Frie, Copenhagen, Gentry "was included in '10 American Negro Artists' with Harvey Cropper, Beauford Delaney, Clifford Jackson, Sam Middleton, Larry Potter, Walter Williams, and others."

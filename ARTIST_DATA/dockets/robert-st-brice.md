@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Robert%20St.%20Brice)
+- [Search Google](https://www.google.com/search?q=Robert%20St.%20Brice%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Zero fulltext hits for "Robert St. Brice"; also tried "Robert Saint Brice", insource:"Robert Saint-Brice", and "Saint-Brice" combined with Haitian/Vodou/painting terms. The only "Saint-Brice" hits on Wikipedia are the French communes Saint-Brice-sous-Foret and Sarcelles-Saint-Brice. This Haitian painter (1898-1973) has no Wikipedia footprint at all.

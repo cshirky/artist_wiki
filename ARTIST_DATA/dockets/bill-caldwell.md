@@ -29,6 +29,12 @@
 
 - None found.
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Bill%20Caldwell&fulltext=1)
+- [Search Google](https://www.google.com/search?q=Bill%20Caldwell%20artist)
+- Review notes: Search redirected to a disambiguation page (https://en.wikipedia.org/wiki/William_Caldwell) with no matching artist entry; link updated to show full-text search results.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. All 65 article hits for "Bill Caldwell" are namesakes in other fields: the Haskell Indians football coach (1910) and the many season/coach-list pages that repeat him, US Army general William B. "Bill" Caldwell IV, a New Zealand Brabham driver in the 1966 Tasman Series and NZ Grand Prix, a Clutha electoral candidate, a Virginia general store in the New Castle Historic District, and a 1966 Ontario band member. The [William Caldwell](https://en.wikipedia.org/wiki/William_Caldwell) disambiguation page carries no artist. Nothing matching the printmaker whose 1973 etching is in the museum's collection; consistent with the docket's existing note that identity is unresolved.

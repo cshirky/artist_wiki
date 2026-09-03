@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Lamar%20Peterson)
+- [Search Google](https://www.google.com/search?q=Lamar%20Peterson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Mark Thomas Gibson](https://en.wikipedia.org/wiki/Mark_Thomas_Gibson) — listed among the 21 Black-diaspora artists in a group exhibition: "Derrick Adams, Laylah Ali, Firelei Báez, … Kerry James Marshall, Wangechi Mutu, Lamar Peterson, Pope.L, Kenny Rivero, Alexandria Smith… Kara Walker, and Fred Wilson."

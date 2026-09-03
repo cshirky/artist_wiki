@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Devin%20Troy%20Strother)
+- [Search Google](https://www.google.com/search?q=Devin%20Troy%20Strother%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Monya Rowe Gallery](https://en.wikipedia.org/wiki/Monya_Rowe_Gallery) — listed among the gallery's represented/exhibited artists: "Josephine Halvorson, Vera Iliatova, Jacolby Satterwhite, Devin Troy Strother and Ann Toebbe."

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Burnham%20Ware)
+- [Search Google](https://www.google.com/search?q=Burnham%20Ware%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Burnham Ware" returns 0 article-namespace hits and no article carries the name in any form. No namesake to rule out.

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Paul%20Stephen%20Benjamin)
+- [Search Google](https://www.google.com/search?q=Paul%20Stephen%20Benjamin%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Institute for Contemporary Art, Richmond](https://en.wikipedia.org/wiki/Institute_for_Contemporary_Art,_Richmond) — listed among the exhibiting artists of the 2019 show Great Force: "Radcliffe Bailey, Benae Beamon, Kevin Beasley, Alexandra Bell, Paul Stephen Benjamin, Sedrick Chisom, Tony Cokes, Bethany Collins, Aria Dean, Tomashi Jackson…"

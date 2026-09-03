@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Bob%20Rivera)
+- [Search Google](https://www.google.com/search?q=Bob%20Rivera%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. All 3 article hits for "Bob Rivera" are the mayor of Thatcher, Arizona, endorsing candidates (2016 United States Senate election in Arizona, 2016 United States House of Representatives elections in Arizona) plus a character in the Philippine series The Legal Wife. A targeted "Bob Rivera artist painter" search returns zero. Nothing matching the artist b. 1943, who has no artworks in the museum's collection feed and so no medium to narrow on.

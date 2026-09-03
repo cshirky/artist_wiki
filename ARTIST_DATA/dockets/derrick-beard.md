@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Derrick%20Beard)
+- [Search Google](https://www.google.com/search?q=Derrick%20Beard%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Both "Derrick Beard" fulltext and insource searches return zero real hits; the 610 loose matches are all split-name coincidences (serpentwithfeet's track "Derrick's Beard", basketball's Derrick Coleman, photographer George Beard, Beard Motorsports, etc.). No namesake articles exist.

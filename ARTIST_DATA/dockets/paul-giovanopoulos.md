@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Paul%20Giovanopoulos)
+- [Search Google](https://www.google.com/search?q=Paul%20Giovanopoulos%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [The Silent Gondoliers](https://en.wikipedia.org/wiki/The_Silent_Gondoliers) — credited as the illustrator of William Goldman's 1983 novella: "Paul Giovanopoulos provided 20 pen-and-ink illustrations for the story."

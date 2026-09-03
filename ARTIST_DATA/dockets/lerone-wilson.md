@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=LeRone%20Wilson)
+- [Search Google](https://www.google.com/search?q=LeRone%20Wilson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched both "LeRone Wilson" and "Lerone Wilson" — 0 hits each, and no article titled with the name. No namesake to rule out.

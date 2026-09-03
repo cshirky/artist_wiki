@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=T.J.%20Dedeaux-Norris)
+- [Search Google](https://www.google.com/search?q=T.J.%20Dedeaux-Norris%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - Correction to this docket's premise — this artist appears to have her own Wikipedia article, filed under a different name: [Tameka Norris](https://en.wikipedia.org/wiki/Tameka_Norris), which opens "Tameka Norris, also known as T.J. Dedeaux-Norris and Meka Jean, is an American visual and performing artist." Worth a human check before this stays in the no-Wikipedia pool.

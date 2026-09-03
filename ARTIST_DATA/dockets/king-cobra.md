@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=KING%20COBRA)
+- [Search Google](https://www.google.com/search?q=KING%20COBRA%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None counted. Wikipedia's [Doreen Garner](https://en.wikipedia.org/wiki/Doreen_Garner) (b. 1986, American sculptor and performance artist) matches this docket on birth year, medium and exhibition profile, and two articles — [Tyler School of Art and Architecture](https://en.wikipedia.org/wiki/Tyler_School_of_Art_and_Architecture) (notable alumni) and [Dayna Danger](https://en.wikipedia.org/wiki/Dayna_Danger) (group exhibition roster) — name Garner. But nothing on Wikipedia connects the name KING COBRA to Doreen Garner: the article never uses it and no redirect exists. If they are the same person, this artist has her own article and does not belong in the no-Wikipedia pool at all. Needs a human call.

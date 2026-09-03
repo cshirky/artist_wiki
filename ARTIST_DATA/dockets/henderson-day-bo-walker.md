@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Henderson%20Day%20%28Bo%29%20Walker)
+- [Search Google](https://www.google.com/search?q=Henderson%20Day%20%28Bo%29%20Walker%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Henderson Day (Bo) Walker" and "Henderson Day Walker" both return 0 fulltext hits, and "Bo Walker" paired with artist/Harlem returns 0. No namesakes to rule out.

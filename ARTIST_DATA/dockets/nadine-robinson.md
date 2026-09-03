@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Nadine%20Robinson)
+- [Search Google](https://www.google.com/search?q=Nadine%20Robinson%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Freestyle Exhibition](https://en.wikipedia.org/wiki/Freestyle_Exhibition) — her work is described among the 2001 Studio Museum show's highlights: "An overhead sound piece by Nadine Robinson that blends political speeches by George W. Bush and Dr. Martin Luther King Jr., with laugh tracks." She is also in the artist roster.

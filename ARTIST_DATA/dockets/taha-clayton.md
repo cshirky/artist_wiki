@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Taha%20Clayton)
+- [Search Google](https://www.google.com/search?q=Taha%20Clayton%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search for "Taha Clayton" returns 0 hits as a phrase; unquoted, the 107 hits are all coincidental co-occurrences of the separate words "Taha" and "Clayton" in citation bylines and sports rosters. No namesake articles exist.

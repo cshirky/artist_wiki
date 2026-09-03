@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Justin%20George)
+- [Search Google](https://www.google.com/search?q=Justin%20George%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Justin George" (43 article hits) and "Justin Georges" (6). All namesakes: Tsleil-Waututh First Nation Chief Justin George (2010 Winter Olympics ceremonies), the mayor of Medicine Bow, Wyoming, Reuters commodities reporter Justin George Varghese, Baltimore Sun / St. Petersburg Times reporter Justin George, ice hockey forward Justin George (Sheffield Steelers), music-video director Justin George, Cameroonian bishop Justin Georges Ebengue, and middle-name matches (Justin Muzinich, Justin Stenhouse, Georges Perrier). The docket carries no dates and no artworks, so nothing narrows it further.

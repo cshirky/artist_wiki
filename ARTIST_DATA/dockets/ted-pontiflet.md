@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Ted%20Pontiflet)
+- [Search Google](https://www.google.com/search?q=Ted%20Pontiflet%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext search returns 0 hits for "Ted Pontiflet", 0 for "Theodore Pontiflet", and 0 for the bare surname "Pontiflet" — the name does not appear anywhere in article space. No namesake articles exist.

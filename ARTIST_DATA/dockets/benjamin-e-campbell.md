@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Benjamin%20E.%20Campbell)
+- [Search Google](https://www.google.com/search?q=Benjamin%20E.%20Campbell%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Benjamin E. Campbell" returns zero hits; the unqualified "Benjamin Campbell" returns 54, all unrelated — the British consul at Lagos (1802–1859) and the articles that cite him (Treaty of Epe, Efunroye Tinubu, Dosunmu, Bight of Benin), the founder of Campbell, California (1826–1907), Florida justice B. Campbell Thornal, Quebec MLA George Benjamin Campbell, Australian judge Sir Walter Benjamin Campbell, and anthropologist Benjamin Campbell. A targeted "Benjamin Campbell artist African American" search returns only the Campbell surname page. Nothing matching the artist b. 1935.

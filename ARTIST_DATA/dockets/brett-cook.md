@@ -16,6 +16,13 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Brett%20Cook)
+- [Search Google](https://www.google.com/search?q=Brett%20Cook%20artist)
+- Search lands on: [Brett Cook](https://en.wikipedia.org/wiki/Brett_Cook) — Australian rules footballer. Rejected by matcher: description isn't art-related.
+- Review notes: No page
+
 ## Wikipedia mentions (up to 5)
 
 - [Liz Lerman](https://en.wikipedia.org/wiki/Liz_Lerman) — "Following a three-year senior fellowship at the Yerba Buena Center for the Arts in San Francisco, California, Liz Lerman and Brett Cook shared the interactive exhibition *Reflection & Action* which was open to the public from October 2022 to April 2023." This is the same artist as the museum's separate `brett-cook-dizney` entry.

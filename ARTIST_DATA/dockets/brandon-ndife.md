@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Brandon%20Ndife)
+- [Search Google](https://www.google.com/search?q=Brandon%20Ndife%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [List of New Museum Triennial Artists](https://en.wikipedia.org/wiki/List_of_New_Museum_Triennial_Artists) — listed among the artists in the New Museum Triennial, between Gabriela Mureb and Erin Jane Nelson. The name is wikilinked, but [[Brandon Ndife]] is a red link — no article exists.

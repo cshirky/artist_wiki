@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Shaun%20El%20C.%20Leonardo)
+- [Search Google](https://www.google.com/search?q=Shaun%20El%20C.%20Leonardo%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - Note first: this artist has his own Wikipedia article, [Shaun Leonardo](https://en.wikipedia.org/wiki/Shaun_Leonardo) ("Shaun El C. Leonardo is an American artist and performer best known for his work exploring the relationships between masculinity, sports, race, and culture"), so the docket's no-Wikipedia premise is wrong and should be corrected. Mentions elsewhere follow.

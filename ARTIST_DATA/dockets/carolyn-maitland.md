@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Carolyn%20Maitland)
+- [Search Google](https://www.google.com/search?q=Carolyn%20Maitland%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. All 7 hits are the British musical-theatre actress [Carolyn Maitland](https://en.wikipedia.org/wiki/Carolyn_Maitland), who has her own article — Miss Saigon, Ghost, Rags, The Woman in White, Wonderland, Groundhog Day, and a Sarah Harding tour replacement. A "Carolyn Maitland artist painter" search returns 0 hits. Nothing connects to a visual artist.

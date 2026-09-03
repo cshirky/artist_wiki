@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=James%20Phillips)
+- [Search Google](https://www.google.com/search?q=James%20Phillips%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [William Rhodes (sculptor)](https://en.wikipedia.org/wiki/William_Rhodes_(sculptor)) — "Rhodes attended the Baltimore School for the Arts, studying with the AfriCOBRA artist James Phillips." The AfriCOBRA identification and Baltimore teaching match this docket's artist (b. 1945). This is the only one of 621 fulltext hits that is him; the rest are namesakes — the James Phillips disambiguation page, the British playwright (b. 1977), the South African rock musician (1959–1995), a K-1 kickboxer, a Sale Sharks rugby player, philatelist Charles James Phillips, Sir James Phillips Kay-Shuttleworth, and many people whose middle name is James Phillips.

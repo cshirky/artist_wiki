@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Oliver%20Johnson&fulltext=1)
+- [Search Google](https://www.google.com/search?q=Oliver%20Johnson%20artist)
+- Review notes: Search redirected to a disambiguation page (https://en.wikipedia.org/wiki/Oliver_Johnson) with no matching artist entry; link updated to show full-text search results.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Oliver Johnson" has 140 fulltext hits, dominated by two namesakes: the jazz drummer Oliver Johnson, who played in Steve Lacy's group (hence the hits in Troubles, The Window, Momentum, The Door, Songs, Interboogieology, Steve Potts, Douglas Ewart, Free jazz), and the 19th-century abolitionist-editor [Oliver Johnson (writer)](https://en.wikipedia.org/wiki/Oliver_Johnson_(writer)) (1809–1889). Others: basketball player Ollie Johnson, a mountain runner, Luke Oliver Johnson, the Indianapolis landowner of Oliver Johnson's Woods. Searched Oliver Johnson against Studio Museum / Harlem / African American painter — nothing for this painter.

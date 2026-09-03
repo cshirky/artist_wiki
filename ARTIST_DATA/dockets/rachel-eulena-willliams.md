@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Rachel%20Eulena%20Willliams)
+- [Search Google](https://www.google.com/search?q=Rachel%20Eulena%20Willliams%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. The docket title misspells the surname; searched the corrected "Rachel Eulena Williams" (0 hits), "Eulena Williams" (0 hits), and insource:/Eulena/ (9 hits, all unrelated — a Cranach portrait title, German place names Eulenau, a crab genus, and two women named Eulena in the Earl Hindman and George L. Mabry Jr. articles). Nothing for this Brooklyn sculptor.

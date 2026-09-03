@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Walter%20Lobyn%20Hamilton)
+- [Search Google](https://www.google.com/search?q=Walter%20Lobyn%20Hamilton%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Fulltext, insource, and "Lobyn Hamilton" searches all return zero hits. The name is distinctive (Chicago artist working in vinyl-record collage; the Studio Museum holds "Angela Davis with Emory Douglas," 2015), so there is no namesake risk — Wikipedia simply has no coverage.

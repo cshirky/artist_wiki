@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Grace%20Williams)
+- [Search Google](https://www.google.com/search?q=Grace%20Williams%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Grace Williams" returns 224 fulltext hits, all traceable to namesakes: the Welsh composer Grace Williams (1906–1977), who accounts for most of them (Sea Sketches, The Parlour, Carillons, Fantasia on Welsh Nursery Tunes, Blue Scar, Wales Millennium Centre, BBC National Orchestra of Wales); the Jamaican cricketer Leila Grace Williams; a Welsh Commonwealth Games table tennis player; the Anne-Marie Duff character in Bad Sisters; Emma Henderson's novel Grace Williams Says It Loud; and an 1885 Lake Michigan steambarge. Narrowed searches pairing the name with Harlem, "Where We At", quilt, sculptor and painter found nothing for this artist (b. 1943).

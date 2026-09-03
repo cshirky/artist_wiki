@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=William%20Keith)
+- [Search Google](https://www.google.com/search?q=William%20Keith%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None confirmed. "William Keith" (853 hits) is dominated by the Scottish Keith family (Earls Marischal), Will Keith Kellogg, classicist W. K. C. Guthrie, historian Keith Hancock, judge William Keith Watkins, and film historian William K. Everson. Not counted, but flagging for human review: [William Keith (artist)](https://en.wikipedia.org/wiki/William_Keith_(artist)) is a Scottish-American landscape painter — but he lived 1838–1911, a century off this docket's 1929–2004, is associated with Tonalism and California rather than Harlem, and is not Black.

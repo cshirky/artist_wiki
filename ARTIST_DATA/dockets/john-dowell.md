@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=John%20Dowell)
+- [Search Google](https://www.google.com/search?q=John%20Dowell%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Dowell (surname)](https://en.wikipedia.org/wiki/Dowell_(surname)) — listed as "John E. Dowell Jr. (born 1941), American printmaker and professor". Important: this artist appears to have his own Wikipedia article, [John E. Dowell Jr.](https://en.wikipedia.org/wiki/John_E._Dowell_Jr.) — "born March 25, 1941, in Philadelphia", printmaker/painter, professor of printmaking at the Tyler School of Art — so the docket's no-Wikipedia premise looks wrong here; worth a human check against the museum record.

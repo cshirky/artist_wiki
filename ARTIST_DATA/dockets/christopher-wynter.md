@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Christopher%20Wynter)
+- [Search Google](https://www.google.com/search?q=Christopher%20Wynter%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Cathedral Parkway–110th Street station (IND Eighth Avenue Line)](https://en.wikipedia.org/wiki/Cathedral_Parkway%E2%80%93110th_Street_station_(IND_Eighth_Avenue_Line)) — "The artwork at the station, installed in 1999, is called *Migrations* by Christopher Wynter in memory of Athie L. Wynter. It has three different areas of mosaic panels, two on each platform and one on the full-time mezzanine." The work was expanded in the 2018 renovation.

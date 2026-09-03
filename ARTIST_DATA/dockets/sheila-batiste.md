@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Sheila%20Batiste)
+- [Search Google](https://www.google.com/search?q=Sheila%20Batiste%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Anonymous Was A Woman Award](https://en.wikipedia.org/wiki/Anonymous_Was_A_Woman_Award) — listed (as a red link) among the 1999 award recipients: "Beth B, Sheila Batiste, Ginny Bishton, Nancy Burson, Judy Fox, Judith Linhares, Ruth Marten, Renee Stout, Steina Vasulka, Cecilia Vicuna." Identity confirmed: the Studio Museum lists her as its 1997-98 Artist in Residence (b. 1955), immediately preceding the 1999 award.

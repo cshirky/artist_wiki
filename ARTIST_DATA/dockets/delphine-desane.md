@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Delphine%20Desane)
+- [Search Google](https://www.google.com/search?q=Delphine%20Desane%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Legacy+](https://en.wikipedia.org/wiki/Legacy%2B) — credited with the album artwork: "The cover art is a portrait art of Femi Kuti and Made Kuti by Delphine Desane."

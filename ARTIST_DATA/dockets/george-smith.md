@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=George%20Smith&fulltext=1)
+- [Search Google](https://www.google.com/search?q=George%20Smith%20artist)
+- Review notes: Search redirected to a disambiguation page (https://en.wikipedia.org/wiki/George_Smith) with no matching artist entry; link updated to show full-text search results.
+
 ## Wikipedia mentions (up to 5)
 
 - [Project Row Houses](https://en.wikipedia.org/wiki/Project_Row_Houses) — listed as a founder in the infobox and history: "Rick Lowe ... founded Project Row Houses in 1993 with James Bettison, Bert Long Jr., Jesse Lott, Floyd Newsum, Bert Samples, and George Smith."

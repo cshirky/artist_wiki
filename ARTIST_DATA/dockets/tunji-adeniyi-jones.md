@@ -35,6 +35,12 @@
 - Artforum — Kaelen Wilson-Goldie review of "Flash of the Spirit" (2017) and Critics' Pick (Dec 2017); cited in the JSMA research guide above, direct URL not yet located
 - Hyperallergic — Seph Rodney, "When Beauty Is a Draw and a Diversion" (Dec 2017); cited in the JSMA research guide, direct URL not yet located
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Tunji%20Adeniyi-Jones)
+- [Search Google](https://www.google.com/search?q=Tunji%20Adeniyi-Jones%20artist)
+- Review notes: No page; many matches. Personal page: https://www.tunjiadeniyi-jones.com/. Many gallery links
+
 ## Wikipedia mentions (up to 5)
 
 - [List of national pavilions at the 60th Venice Biennale](https://en.wikipedia.org/wiki/List_of_national_pavilions_at_the_60th_Venice_Biennale) — listed first among the Nigeria pavilion artists: "Tunji Adeniyi-Jones, Ndidi Dike, Onyeka Igwe, Toyin Ojih Odutola, Abraham Oghobase, Precious Okoyomon, Yinka Shonibare CBE RA, and Fatimah Tuggar".

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Russell%20Hamilton)
+- [Search Google](https://www.google.com/search?q=Russell%20Hamilton%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. All 64 hits are namesakes or reversed-citation artifacts: Russell Hamilton (singer-songwriter) (b. 1969, stage name "Russell"), Russell Hamilton McBean (Royal Navy officer, 1894-1963), Garth Russell Hamilton (Australian MP), the Hamilton-Russell Viscounts Boyne, and "Russell; Hamilton" co-author pairs in reference lists. [Russ Hamilton](https://en.wikipedia.org/wiki/Russ_Hamilton) is a disambiguation page carrying only those. Nothing for a visual artist.

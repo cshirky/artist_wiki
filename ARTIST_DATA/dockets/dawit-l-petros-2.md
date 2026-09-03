@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Dawit%20L%20Petros)
+- [Search Google](https://www.google.com/search?q=Dawit%20L%20Petros%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [Heba Amin](https://en.wikipedia.org/wiki/Heba_Amin) — described as her collaborator: Amin is "co-founder of the Black Athena Collective along with artist Dawit L. Petros."

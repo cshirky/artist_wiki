@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Ephrem%20Solomon)
+- [Search Google](https://www.google.com/search?q=Ephrem%20Solomon%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. Searched "Ephrem Solomon", insource:"Ephrem Solomon", and "Ephrem Solomon Ethiopian" — zero article-space hits for the name as a unit. The Ethiopian contemporary artist (b. 1983, Addis Ababa) is unmentioned; loose hits are unrelated Ethiopian-topic articles matching "Ephrem" and "Solomon" separately.

@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Albert%20Artwell)
+- [Search Google](https://www.google.com/search?q=Albert%20Artwell%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [National Gallery of Jamaica](https://en.wikipedia.org/wiki/National_Gallery_of_Jamaica) — named in a list of notable Jamaican artists: "John Dunkley, Mallica 'Kapo' Reynolds, Edna Manley, Barrington Watson, Albert Artwell, Everald Brown, Cecil Baugh…"

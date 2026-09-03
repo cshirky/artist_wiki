@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Robert%20LaVigne)
+- [Search Google](https://www.google.com/search?q=Robert%20LaVigne%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - [John Wieners](https://en.wikipedia.org/wiki/John_Wieners) — "There he became close to painter Robert LaVigne and the collage artist Wallace Berman who was involved in the Beat Movement." Identity: the Studio Museum gives 1929-2014 and holds his oil "Tree with Dog" (1958-59, gift of Mr. and Mrs. David K. Anderson); the Beat-scene painter Robert LaVigne (b. 1928/1929, d. 2014) was working in San Francisco in exactly those years, so these are the same person.

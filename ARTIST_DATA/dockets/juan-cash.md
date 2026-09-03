@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Juan%20Cash)
+- [Search Google](https://www.google.com/search?q=Juan%20Cash%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Juan Cash" returns 0 article hits, with or without "artist". No namesakes and no disambiguation page exist. The docket has no dates and no artworks in the collection feed, so there is no further handle to search on.

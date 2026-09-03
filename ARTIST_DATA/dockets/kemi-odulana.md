@@ -16,6 +16,12 @@
 
 ## Press (up to 5)
 
+## Wikipedia search
+
+- [Search Wikipedia](https://en.wikipedia.org/w/index.php?search=Kemi%20Odulana)
+- [Search Google](https://www.google.com/search?q=Kemi%20Odulana%20artist)
+- Review notes: None yet.
+
 ## Wikipedia mentions (up to 5)
 
 - None found. "Kemi Odulana" returns 0 hits; the surname alone ("Odulana") returns only Nigerian political and royal figures — Samuel Odulana Odugade I (Olubadan of Ibadan), Adebayo F. Odulana (Lagos State House of Assembly), A. F. Odulana (1959 general election). No artist.
