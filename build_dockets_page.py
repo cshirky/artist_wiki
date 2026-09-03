@@ -56,11 +56,12 @@ def render_inline(text):
     return text
 
 
-def render_list(body):
+def render_list(body, section_name=None):
     """Body is a block of '- ' (and occasional nested '  - ') bullet lines."""
     lines = [l for l in body.strip("\n").splitlines() if l.strip()]
     if not lines:
-        return "<p class=\"empty\">Not yet researched.</p>"
+        empty_text = "No notes." if section_name == "Notes" else "Not yet researched."
+        return f'<p class="empty">{empty_text}</p>'
     out = ["<ul>"]
     li_open = False
     nested_open = False
@@ -194,7 +195,7 @@ def render_artist(row):
     sections_html = []
     for name, body in rename_section_counts(reorder_sections(sections), quality):
         sections_html.append(
-            f'<details><summary>{html.escape(name)}</summary>{render_list(body)}</details>'
+            f'<details><summary>{html.escape(name)}</summary>{render_list(body, section_name=name)}</details>'
         )
 
     dates = html.escape(front.get("Dates", row["dates"]))
