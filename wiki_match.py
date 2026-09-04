@@ -214,6 +214,7 @@ MANUAL_WIKI_MATCHES = {
     "James L. Wells": "James Lesesne Wells",
     "James Little": "James Little (painter)",
     "Jeanne Raynal": "Jeanne Reynal",
+    "Joseph (\"Joe\") S. Lewis III": "Joe Lewis (artist)",
     "Jules Allen": "Jules T. Allen",
     "Kameelah Janan Rasheed": "Kameelah Janan Rasheed",
     "Leroy Woodson": "LeRoy Woodson",

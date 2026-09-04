@@ -157,6 +157,14 @@ Artists formerly listed in `ARTIST_IMAGE_NOWIKI.md` whose Wikipedia pages were f
 - [Search Google](https://www.google.com/search?q=Shaun%20El%20C.%20Leonardo%20artist)
 - Notes: Matched — Wikipedia titles the article 'Shaun Leonardo' without the middle initials, but it opens "Shaun El C. Leonardo is an American artist and performer", the museum's spelling verbatim. Found during the docket Wikipedia-mentions pass.
 
+## Joseph ("Joe") S. Lewis III
+
+- Dates: b. 1953
+- [Museum page](https://www.studiomuseum.org/artists/joseph-joe-s-lewis-iii)
+- [Wikipedia](https://en.wikipedia.org/wiki/Joe_Lewis_(artist))
+- [Search Google](https://www.google.com/search?q=Joseph%20%28%22Joe%22%29%20S.%20Lewis%20III%20artist)
+- Notes: Matched — Wikipedia titles the article "Joe Lewis (artist)," the shortened form of the museum's full name; b. 1953 NYC, co-founding director of Fashion Moda, dean of UC Irvine's Claire Trevor School of the Arts 2010–14, now president of the Noah Purifoy Foundation — bio matches exactly. Found during docket research (gallery/press and bio phases both independently corroborated it).
+
 ## Al Loving
 
 - Dates: 1935–2005
