@@ -93,81 +93,63 @@ consistent:**
   (Own site / Social media sections for artists who died before the web
   existed): `charles-abramson`, `georges-liautaud`.
 
-**Next phase (in progress, started 2026-09-03):** fill in Own Site,
-Social Media, and Bio for every artist that lacks them. Uses its own
-pattern, `bio_batch_NN.py` (distinct from `research_batch_NN.py`), and
-its own helper in `docket_html_utils.py`: `apply_bio_research(text, slug,
+**Bio phase — COMPLETE (2026-09-04):** filled in Own Site, Social Media,
+and Bio for every one of the 287 dockets. Used its own pattern,
+`bio_batch_NN.py` (distinct from `research_batch_NN.py`), and its own
+helper in `docket_html_utils.py`: `apply_bio_research(text, slug,
 own_site=[...], social_media=[...], bio=[...], note=...)` — these three
 sections carry no "(N)" count in their `<summary>` and aren't part of the
 gallery/press docket quality score, so nothing here is auto-derived; pass
 exactly the `li(...)` lists you want rendered.
 
-- Done: `bio_batch_01.py` (16 artists, Raúl Acero through Kajahl Benes),
-  `bio_batch_02.py` (25 researched + 2 quick placeholders — "Unidentified
-  Artist" and "B.K." aren't real, searchable names, so those two just got
-  a one-line "not researchable" note with no web search — Paul Stephen
-  Benjamin through Brett Cook-Dizney), `bio_batch_03.py` (50 artists,
-  Hervé Cortinat through Fred Holland), `bio_batch_04.py` (20 artists,
-  Jacqui Holmes through A.K. Jenkins — cut short by this session's
-  WebSearch budget limit, 200/200, partway through a 100-artist target),
-  `bio_batch_05.py` (20 artists, Genesis Jerez through D. Lammie-Hanson,
-  skipping `georges-liautaud` which was already filled),
-  `bio_batch_06.py` (44 artists, Robert LaVigne through Chinedu Felix
-  Osuchukwu), and `bio_batch_07.py` (50 artists, Hayward Oubre through
-  Yarrow Slaps, skipping `michel-sivnil` which was already filled).
-  **237 of 287** filled in all three fields as of 2026-09-04 (some were
-  already filled from earlier ad hoc work, scattered rather than a clean
-  alphabetical prefix — check a docket's actual `Own site`/`Social
-  media`/`Bio` content, not position number, to know if it's done).
-- **Not done: the remaining 50 artists.** Continue in DOCKETS.md
-  alphabetical order (next up: A.J. Smith, right after Yarrow Slaps) — a
-  quick per-slug check before researching avoids redoing already-filled
-  entries. One WebSearch per artist (name + "website instagram", adjusted
-  for context) usually surfaces all three fields at once; verify identity
-  against the docket's existing dates/medium exactly like the
-  gallery/press phase did, and add a `note` when a search meaningfully
-  updates or resolves an existing identity flag. Batch 5 found one more
-  probable missed Wikipedia match: `william-keith`'s dates (1929–2004)
-  exactly match the Wikipedia article "Bill Keith (artist)"
-  (painter/visual poet, founded the Malcolm X Art Center) — flagged
-  IMPORTANT in the docket, same as the
-  `joseph-joe-s-lewis-iii`/`john-dowell` pattern below, not yet actioned
-  into `MANUAL_WIKI_MATCHES`. Batch 6 turned up one unresolved date
-  conflict (`shaun-el-c-leonardo`: this docket's b. 1976 vs. every other
-  source's b. 1979 — flagged, not picked) and one oddity worth a second
-  look: `george-mingo`'s only substantive source is a 1975 portrait *of*
-  him by Lloyd Stevens in the museum's own collection, raising the
-  question of whether this docket conflates sitter and artist. Batch 7
-  reinforced the existing IMPORTANT flag on `rozeal` (Iona Rozeal Brown —
-  has her own Wikipedia article, still not actioned into
-  MANUAL_WIKI_MATCHES) and found two more unresolved date conflicts:
-  `sanou-oumar` (docket b. 1986 vs. sources' b. 1980) and
-  `essie-bendolph-pettway` (docket b. 1942 vs. Souls Grown Deep's b.
-  1956) — both flagged, neither picked. Examples so far: `albert-artwell`
-  got a death-year conflict flag (docket says 2014, National Gallery of
-  Jamaica's own memorial notice says 2018); `john-bankston`'s earlier
-  "birth year mismatch, unconfirmed" flag resolved to confirmed (b. 1963
-  matches independently); `wesley-clark` — every search surfaces a
-  different, unrelated living artist of the same name (already flagged
-  in this docket's Notes) rather than the 1938-2021 subject, so Own
-  site/Social/Bio were left "none found for this docket's subject" rather
-  than filled with the wrong person's info; `brett-cook` /
-  `brett-cook-dizney` — reinforced (not yet merged) the existing
-  probable-duplicate-name-pair flag between these two dockets;
-  `john-dowell` turns out to have his own Wikipedia article (John E.
-  Dowell Jr., dates match exactly) — flagged for MANUAL_WIKI_MATCHES/
-  ARTIST_ERRATA, same as the gallery/press phase's
-  james-h-karales/murray-de-pillars pattern — this docket shouldn't exist
-  once that's actioned; `justin-georges` / `justine-georges` — flagged
-  as a likely duplicate/misspelling pair (every search for the latter
-  resolves to the former's museum page), not merged; **`joseph-joe-s-lewis-iii`**
-  already carried an IMPORTANT flag for a probable Wikipedia match under
-  "Joe Lewis (artist)" — batch 4 independently corroborated it (same
-  bio: b. 1953 NYC, Fashion Moda co-founder, UC Irvine art dean,
-  president of the Noah Purifoy Foundation), strengthening the case for
-  MANUAL_WIKI_MATCHES; `feburary-james`'s docket carries the museum's own
-  misspelling — her actual name is February James, reinforced (not
-  newly discovered) by this batch.
+Ran as eight batches: `bio_batch_01.py` (16, Raúl Acero–Kajahl Benes),
+`bio_batch_02.py` (25 + 2 quick placeholders — "Unidentified Artist" and
+"B.K." aren't real, searchable names — Paul Stephen Benjamin–Brett
+Cook-Dizney), `bio_batch_03.py` (50, Hervé Cortinat–Fred Holland),
+`bio_batch_04.py` (20, Jacqui Holmes–A.K. Jenkins — cut short by a
+session WebSearch cap of 200 calls), `bio_batch_05.py` (20, Genesis
+Jerez–D. Lammie-Hanson), `bio_batch_06.py` (44, Robert LaVigne–Chinedu
+Felix Osuchukwu), `bio_batch_07.py` (50, Hayward Oubre–Yarrow Slaps),
+and `bio_batch_08.py` (50, A.J. Smith–Yéanzi). All 287 articles verified
+against the standard quality-score/count snippet after every batch.
+
+**Outstanding flags left by this phase, not yet actioned — the next
+concrete work here is resolving these, not more research:**
+
+- *Probable missed Wikipedia matches* (candidates for
+  `MANUAL_WIKI_MATCHES` in `wiki_match.py`, moving the docket to
+  `ARTIST_ERRATA.md`): `aj-smith` (b. 1952 Jonestown MS — exact match to
+  "A.J. Smith (artist)"), `william-keith` (1929–2004 — exact match to
+  "Bill Keith (artist)"), `rozeal` (Iona Rozeal Brown — has her own
+  article), `vincent-smith` (1929–2003 — exact match to "Vincent D.
+  Smith"), `james-son-ford-thomas` (1926–1993 — same person as "James
+  Thomas (blues musician)"), `john-dowell` (exact match to "John E.
+  Dowell Jr."), `joseph-joe-s-lewis-iii` (probable match to "Joe Lewis
+  (artist)"). `janet-e-taylor` is a softer case — Janet Taylor Pickett
+  (b. 1948) matches the docket's dates but the name itself doesn't
+  literally match, so it needs direct confirmation before treating as
+  the same person.
+- *Unresolved date/identity conflicts* (flagged in each docket's Notes,
+  none picked): `sanou-oumar` (b. 1986 vs. sources' b. 1980),
+  `essie-bendolph-pettway` (b. 1942 vs. Souls Grown Deep's b. 1956),
+  `shaun-el-c-leonardo` (b. 1976 vs. every source's b. 1979),
+  `albert-artwell` (d. 2014 vs. NGJ's own memorial notice's d. 2018),
+  `antoine-obin` (d. 1990 vs. every source's d. 1992).
+- *Namesake/duplicate risks, deliberately not merged*: `fabian-williams`
+  (vs. the Atlanta muralist), `wendy-wilson` (multiple unrelated
+  artists), `wesley-clark` (a different living artist keeps surfacing),
+  `brett-cook`/`brett-cook-dizney` (probable duplicate pair),
+  `justin-georges`/`justine-georges` (probable duplicate/misspelling
+  pair).
+- *Oddities worth a second look*: `george-mingo`'s only substantive
+  source is a 1975 portrait *of* him by Lloyd Stevens in the museum's
+  own collection — worth checking whether this docket conflates sitter
+  and artist; `terrell-richard-avedon-studio`'s museum credit (a
+  "Portrait of Elizabeth Catlett," gift of Lowery Stokes Sims, 2002) is
+  still unresolved as a name vs. a garbled/misattributed credit.
+- `feburary-james`'s docket carries the museum's own misspelling — her
+  actual name is February James (already reflected in the docket, no
+  action needed elsewhere).
 - **Slug encoding gotcha:** most accented-name article `id`s in
   `dockets.html` are percent-encoded (`ra%C3%BAl-acero`, `y%C3%A9anzi`),
   but at least one isn't — `shaunté-gates` uses the raw Unicode character
