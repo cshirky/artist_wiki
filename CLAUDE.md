@@ -110,26 +110,34 @@ exactly the `li(...)` lists you want rendered.
   Hervé Cortinat through Fred Holland), `bio_batch_04.py` (20 artists,
   Jacqui Holmes through A.K. Jenkins — cut short by this session's
   WebSearch budget limit, 200/200, partway through a 100-artist target),
-  and `bio_batch_05.py` (20 artists, Genesis Jerez through D.
-  Lammie-Hanson, skipping `georges-liautaud` which was already filled).
-  **143 of 287** filled in all three fields as of 2026-09-04 (some were
-  already filled from earlier ad hoc work, scattered rather than a clean
-  alphabetical prefix — check a docket's actual `Own site`/`Social
-  media`/`Bio` content, not position number, to know if it's done).
-- **Not done: the remaining 144 artists.** Continue in DOCKETS.md
-  alphabetical order (next up: Robert LaVigne, right after D.
-  Lammie-Hanson) — a quick per-slug check before researching avoids
-  redoing already-filled entries. One WebSearch per artist (name +
-  "website instagram", adjusted for context) usually surfaces all three
-  fields at once; verify identity against the docket's existing
-  dates/medium exactly like the gallery/press phase did, and add a `note`
-  when a search meaningfully updates or resolves an existing identity
-  flag. Batch 5 found one more probable missed Wikipedia match:
-  `william-keith`'s dates (1929–2004) exactly match the Wikipedia article
-  "Bill Keith (artist)" (painter/visual poet, founded the Malcolm X Art
-  Center) — flagged IMPORTANT in the docket, same as the
+  `bio_batch_05.py` (20 artists, Genesis Jerez through D. Lammie-Hanson,
+  skipping `georges-liautaud` which was already filled), and
+  `bio_batch_06.py` (44 artists, Robert LaVigne through Chinedu Felix
+  Osuchukwu). **187 of 287** filled in all three fields as of 2026-09-04
+  (some were already filled from earlier ad hoc work, scattered rather
+  than a clean alphabetical prefix — check a docket's actual `Own
+  site`/`Social media`/`Bio` content, not position number, to know if
+  it's done).
+- **Not done: the remaining 100 artists.** Continue in DOCKETS.md
+  alphabetical order (next up: Hayward Oubre, right after Chinedu Felix
+  Osuchukwu) — a quick per-slug check before researching avoids redoing
+  already-filled entries. One WebSearch per artist (name + "website
+  instagram", adjusted for context) usually surfaces all three fields at
+  once; verify identity against the docket's existing dates/medium
+  exactly like the gallery/press phase did, and add a `note` when a
+  search meaningfully updates or resolves an existing identity flag.
+  Batch 5 found one more probable missed Wikipedia match: `william-keith`'s
+  dates (1929–2004) exactly match the Wikipedia article "Bill Keith
+  (artist)" (painter/visual poet, founded the Malcolm X Art Center) —
+  flagged IMPORTANT in the docket, same as the
   `joseph-joe-s-lewis-iii`/`john-dowell` pattern below, not yet actioned
-  into `MANUAL_WIKI_MATCHES`. Examples so far: `albert-artwell`
+  into `MANUAL_WIKI_MATCHES`. Batch 6 turned up one unresolved date
+  conflict (`shaun-el-c-leonardo`: this docket's b. 1976 vs. every other
+  source's b. 1979 — flagged, not picked) and one oddity worth a second
+  look: `george-mingo`'s only substantive source is a 1975 portrait *of*
+  him by Lloyd Stevens in the museum's own collection, raising the
+  question of whether this docket conflates sitter and artist. Examples
+  so far: `albert-artwell`
   got a death-year conflict flag (docket says 2014, National Gallery of
   Jamaica's own memorial notice says 2018); `john-bankston`'s earlier
   "birth year mismatch, unconfirmed" flag resolved to confirmed (b. 1963
