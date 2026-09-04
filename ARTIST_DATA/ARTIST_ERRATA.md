@@ -152,10 +152,10 @@ Artists formerly listed in `ARTIST_IMAGE_NOWIKI.md` whose Wikipedia pages were f
 
 ## Shaun El C. Leonardo
 
-- Dates: b. 1976
+- Dates: b. 1976 (museum) / b. 1979 (Wikipedia and every other source checked — unresolved)
 - [Wikipedia](https://en.wikipedia.org/wiki/Shaun_Leonardo)
 - [Search Google](https://www.google.com/search?q=Shaun%20El%20C.%20Leonardo%20artist)
-- Notes: Matched — Wikipedia titles the article 'Shaun Leonardo' without the middle initials, but it opens "Shaun El C. Leonardo is an American artist and performer", the museum's spelling verbatim. Found during the docket Wikipedia-mentions pass.
+- Notes: Matched — Wikipedia titles the article 'Shaun Leonardo' without the middle initials, but it opens "Shaun El C. Leonardo is an American artist and performer", the museum's spelling verbatim. Found during the docket Wikipedia-mentions pass. Birth-year conflict, not resolved: the museum's own listing (and this docket) give b. 1976, but Wikipedia and every other source checked during docket research consistently give b. 1979, Queens, NY — otherwise a clear identity match (masculinity/sports/race/culture performance work), so flagging rather than picking a year.
 
 ## Joseph ("Joe") S. Lewis III
 
