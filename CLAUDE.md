@@ -107,21 +107,29 @@ exactly the `li(...)` lists you want rendered.
   Artist" and "B.K." aren't real, searchable names, so those two just got
   a one-line "not researchable" note with no web search — Paul Stephen
   Benjamin through Brett Cook-Dizney), `bio_batch_03.py` (50 artists,
-  Hervé Cortinat through Fred Holland), and `bio_batch_04.py` (20 artists,
+  Hervé Cortinat through Fred Holland), `bio_batch_04.py` (20 artists,
   Jacqui Holmes through A.K. Jenkins — cut short by this session's
-  WebSearch budget limit, 200/200, partway through a 100-artist target).
-  **123 of 287** filled in all three fields as of 2026-09-04 (10 were
+  WebSearch budget limit, 200/200, partway through a 100-artist target),
+  and `bio_batch_05.py` (20 artists, Genesis Jerez through D.
+  Lammie-Hanson, skipping `georges-liautaud` which was already filled).
+  **143 of 287** filled in all three fields as of 2026-09-04 (some were
   already filled from earlier ad hoc work, scattered rather than a clean
   alphabetical prefix — check a docket's actual `Own site`/`Social
   media`/`Bio` content, not position number, to know if it's done).
-- **Not done: the remaining 164 artists.** Continue in DOCKETS.md
-  alphabetical order (next up: position 122, Genesis Jerez) — a quick
-  per-slug check before researching avoids redoing already-filled
-  entries. One WebSearch per artist (name + "website instagram", adjusted
-  for context) usually surfaces all three fields at once; verify identity
-  against the docket's existing dates/medium exactly like the gallery/press
-  phase did, and add a `note` when a search meaningfully updates or
-  resolves an existing identity flag. Examples so far: `albert-artwell`
+- **Not done: the remaining 144 artists.** Continue in DOCKETS.md
+  alphabetical order (next up: Robert LaVigne, right after D.
+  Lammie-Hanson) — a quick per-slug check before researching avoids
+  redoing already-filled entries. One WebSearch per artist (name +
+  "website instagram", adjusted for context) usually surfaces all three
+  fields at once; verify identity against the docket's existing
+  dates/medium exactly like the gallery/press phase did, and add a `note`
+  when a search meaningfully updates or resolves an existing identity
+  flag. Batch 5 found one more probable missed Wikipedia match:
+  `william-keith`'s dates (1929–2004) exactly match the Wikipedia article
+  "Bill Keith (artist)" (painter/visual poet, founded the Malcolm X Art
+  Center) — flagged IMPORTANT in the docket, same as the
+  `joseph-joe-s-lewis-iii`/`john-dowell` pattern below, not yet actioned
+  into `MANUAL_WIKI_MATCHES`. Examples so far: `albert-artwell`
   got a death-year conflict flag (docket says 2014, National Gallery of
   Jamaica's own memorial notice says 2018); `john-bankston`'s earlier
   "birth year mismatch, unconfirmed" flag resolved to confirmed (b. 1963
