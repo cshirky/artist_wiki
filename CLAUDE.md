@@ -6,6 +6,104 @@ each one (own site, social media, bio, exhibition history, press,
 Wikipedia mentions-without-an-article) — evidence a future Wikipedia
 article could be built from.
 
+## Current status — resume point (2026-09-03)
+
+**`ARTIST_DATA/dockets.html` is now the canonical, hand/programmatically-
+edited record.** The `ARTIST_IMAGE_NOWIKI.md`/`ARTIST_NOIMAGE_NOWIKI.md`
+pools, `DOCKETS.md`, and the individual `dockets/*.md` files are no longer
+updated — they're legacy inputs, slated for deletion once this migration
+is done. `build_dockets_page.py` (the old .md → HTML generator) is
+likewise obsolete; don't run it, it would overwrite the hand-edits below.
+
+**Gallery/press research** (find real exhibition venues and press
+mentions for each artist, write them into the "Shown at" / "Press"
+sections of `dockets.html`) is **complete for all 287 artists** in the old
+`DOCKETS.md` table, as of `research_batch_08.py` on 2026-09-03. Findings
+through batch 6 are written up in `MENTIONS.md` (date conflicts flagged,
+likely duplicate-name pairs, a probable Wikipedia match the automated
+matcher missed, etc) — batches 7 and 8's findings are NOT yet folded into
+that report; worth doing before treating MENTIONS.md as the complete
+picture. Notable items from batches 7-8, not yet in MENTIONS.md:
+- Possible missed Wikipedia matches (a Wikidata item exists but no linked
+  article found): Patricia Satterwhite, Alfred J. Smith, Adolfo Nadal
+  Walcot, Henderson Day "Bo" Walker.
+- Namesake risks flagged and deliberately NOT used to fill in a docket
+  (kept `unreviewed`, not promoted to `draft`): `fabian-williams` (vs. the
+  well-known Atlanta muralist Fabian "Occasional Superstar" Williams) and
+  `wendy-wilson` (multiple unrelated artists share the name, none tied to
+  this docket's Print/Work-on-Paper record).
+- `stephanie-weaver` and `allan-zion` were confirmed against a same-named
+  but clearly different person (a Huntsville, AL animal-portrait painter;
+  and the unrelated painter Ben-Zion, respectively) — noted in each
+  docket so the distinction isn't re-litigated later.
+
+Every batch script (`research_batch_01.py` through `_08.py`) ran the same
+full-file verification snippet — checks quality-score arithmetic and that
+the "Shown at"/"Press" `<summary>` counts match the `g`/`p` numbers in the
+quality line — before being considered done; all 287 articles currently
+pass it.
+
+**Known bug, fixed once (2026-09-03):** `research_batch_07.py` (written
+by an agent that got cut off by a rate limit before it could verify its
+own work) passed `wiki_count=0` to every one of its 86 `apply_research`
+calls regardless of what a docket's "Wikipedia mentions" section actually
+already held — silently zeroing the `w` component of the quality score
+for 35 already-researched articles, even though the mentions themselves
+were untouched and still correct (a display bug, not data loss).
+`christopher-wynter` had one further case where a stale `w` value was
+carried forward unchanged. A follow-up pass recomputed `w` for all 81
+articles touched by batches 7-8 directly from each docket's actual
+"Wikipedia mentions" `<li><a>` count and patched the 36 that were wrong.
+**If a future batch script reuses an existing docket's `wiki_count`
+(rather than "None found" territory), read the true value from the
+docket's current "Wikipedia mentions" section — don't assume the
+existing quality line is correct, and never hardcode 0** as a default
+unless the mentions section is genuinely empty.
+
+That same recompute pass also found 12 further pre-existing mismatches
+elsewhere in the file, unrelated to batches 7-8 (each off by exactly 1: a
+"flag for human review / not counted" mention bullet had mistakenly been
+included in `w`). **Fixed 2026-09-03** along with a round of viewer
+cleanups requested directly against `dockets.html`:
+`charles-abramson`, `charles-r-burwell`, `c-daniel-dawson`,
+`t-j-dedeaux-norris`, `fred-holland`, `james-h-karales`, `lauren-kelley`,
+`shaun-el-c-leonardo`, `kayode-ojo`, `lamar-peterson`, `murray-de-pillars`,
+`larry-potter`.
+
+**Viewer/data cleanups (2026-09-03), all applied directly to
+`dockets.html` and to `docket_html_utils.py` so future batches stay
+consistent:**
+- Quality line now uses correct singular/plural ("1 gallery link" /
+  "1 wikipedia mention", not "1 gallery links"). `replace_quality()` in
+  `docket_html_utils.py` generates this correctly going forward.
+- A `meta-row anchor` line that used to start "—; ..." (no dates known)
+  now reads "Bio info missing on Studio site; ..." instead.
+- The dates badge gets a `nodeath` class (styled yellow, `--nodeath` CSS
+  var) when it's "b. YYYY" — birth known, no death date — so it's
+  visually distinct from a full "YYYY–YYYY" range or an all-unknown "—".
+- The has-images/no-images pool badge is gone (the meta-row anchor text
+  already says whether the museum lists any artworks, so the badge was
+  redundant).
+- The unreviewed/draft/verified status badge is gone from the visible
+  page, but **the status itself is preserved** as a `data-status`
+  attribute on each `<article>` tag (not rendered) — `set_status_draft()`
+  now flips that attribute instead of swapping a badge span. Any future
+  code reading status should read `data-status`, not look for a badge.
+- `pre-internet` → `pre-web` in the two dockets that used that phrasing
+  (Own site / Social media sections for artists who died before the web
+  existed): `charles-abramson`, `georges-liautaud`.
+
+**Next phase (not started):** fill in Own Site, Social Media, and Bio for
+every artist that lacks them — since only Shown at/Press/Searches/Notes
+have been touched so far, that's nearly all 287. No `research_batch_09.py`
+pattern exists yet for this phase; it'll need its own approach (these
+fields are more open-ended than gallery/press citations).
+
+Once both phases are done and reviewed, retire `ARTIST_IMAGE_NOWIKI.md`,
+`ARTIST_NOIMAGE_NOWIKI.md`, `DOCKETS.md`, and `dockets/*.md`, and remove
+this section along with the now-inapplicable parts of "Docket workflow"
+and "Architecture" below.
+
 ## Relationship to museum_flashcards
 
 This project was split off from `../museum_flashcards`, a flashcard/quiz
