@@ -93,11 +93,75 @@ consistent:**
   (Own site / Social media sections for artists who died before the web
   existed): `charles-abramson`, `georges-liautaud`.
 
-**Next phase (not started):** fill in Own Site, Social Media, and Bio for
-every artist that lacks them — since only Shown at/Press/Searches/Notes
-have been touched so far, that's nearly all 287. No `research_batch_09.py`
-pattern exists yet for this phase; it'll need its own approach (these
-fields are more open-ended than gallery/press citations).
+**Next phase (in progress, started 2026-09-03):** fill in Own Site,
+Social Media, and Bio for every artist that lacks them. Uses its own
+pattern, `bio_batch_NN.py` (distinct from `research_batch_NN.py`), and
+its own helper in `docket_html_utils.py`: `apply_bio_research(text, slug,
+own_site=[...], social_media=[...], bio=[...], note=...)` — these three
+sections carry no "(N)" count in their `<summary>` and aren't part of the
+gallery/press docket quality score, so nothing here is auto-derived; pass
+exactly the `li(...)` lists you want rendered.
+
+- Done: `bio_batch_01.py` (16 artists, Raúl Acero through Kajahl Benes),
+  `bio_batch_02.py` (25 researched + 2 quick placeholders — "Unidentified
+  Artist" and "B.K." aren't real, searchable names, so those two just got
+  a one-line "not researchable" note with no web search — Paul Stephen
+  Benjamin through Brett Cook-Dizney), `bio_batch_03.py` (50 artists,
+  Hervé Cortinat through Fred Holland), and `bio_batch_04.py` (20 artists,
+  Jacqui Holmes through A.K. Jenkins — cut short by this session's
+  WebSearch budget limit, 200/200, partway through a 100-artist target).
+  **123 of 287** filled in all three fields as of 2026-09-04 (10 were
+  already filled from earlier ad hoc work, scattered rather than a clean
+  alphabetical prefix — check a docket's actual `Own site`/`Social
+  media`/`Bio` content, not position number, to know if it's done).
+- **Not done: the remaining 164 artists.** Continue in DOCKETS.md
+  alphabetical order (next up: position 122, Genesis Jerez) — a quick
+  per-slug check before researching avoids redoing already-filled
+  entries. One WebSearch per artist (name + "website instagram", adjusted
+  for context) usually surfaces all three fields at once; verify identity
+  against the docket's existing dates/medium exactly like the gallery/press
+  phase did, and add a `note` when a search meaningfully updates or
+  resolves an existing identity flag. Examples so far: `albert-artwell`
+  got a death-year conflict flag (docket says 2014, National Gallery of
+  Jamaica's own memorial notice says 2018); `john-bankston`'s earlier
+  "birth year mismatch, unconfirmed" flag resolved to confirmed (b. 1963
+  matches independently); `wesley-clark` — every search surfaces a
+  different, unrelated living artist of the same name (already flagged
+  in this docket's Notes) rather than the 1938-2021 subject, so Own
+  site/Social/Bio were left "none found for this docket's subject" rather
+  than filled with the wrong person's info; `brett-cook` /
+  `brett-cook-dizney` — reinforced (not yet merged) the existing
+  probable-duplicate-name-pair flag between these two dockets;
+  `john-dowell` turns out to have his own Wikipedia article (John E.
+  Dowell Jr., dates match exactly) — flagged for MANUAL_WIKI_MATCHES/
+  ARTIST_ERRATA, same as the gallery/press phase's
+  james-h-karales/murray-de-pillars pattern — this docket shouldn't exist
+  once that's actioned; `justin-georges` / `justine-georges` — flagged
+  as a likely duplicate/misspelling pair (every search for the latter
+  resolves to the former's museum page), not merged; **`joseph-joe-s-lewis-iii`**
+  already carried an IMPORTANT flag for a probable Wikipedia match under
+  "Joe Lewis (artist)" — batch 4 independently corroborated it (same
+  bio: b. 1953 NYC, Fashion Moda co-founder, UC Irvine art dean,
+  president of the Noah Purifoy Foundation), strengthening the case for
+  MANUAL_WIKI_MATCHES; `feburary-james`'s docket carries the museum's own
+  misspelling — her actual name is February James, reinforced (not
+  newly discovered) by this batch.
+- **Slug encoding gotcha:** most accented-name article `id`s in
+  `dockets.html` are percent-encoded (`ra%C3%BAl-acero`, `y%C3%A9anzi`),
+  but at least one isn't — `shaunté-gates` uses the raw Unicode character
+  in its `id`. `get_article_span()` raises loudly if a slug guess is
+  wrong (it doesn't silently no-op), so this is self-correcting, but
+  don't assume percent-encoding — grep the actual `id="..."` in
+  `dockets.html` for any name with a non-ASCII character before writing
+  the `apply_bio_research()` call.
+- **WebSearch budget note:** batch 4 hit a hard session cap of exactly
+  200 WebSearch calls (not the usual gradual rate-limit warning) partway
+  through — a session doing this work should expect to run out well
+  before 100 artists if earlier batches in the same session already used
+  some of that budget. Plan batch sizes accordingly, or expect to stop
+  and resume mid-batch as this one did.
+- This phase is large (~164 artists remaining) and will take many
+  sessions, same as the gallery/press phase did across 8 batches.
 
 Once both phases are done and reviewed, retire `ARTIST_IMAGE_NOWIKI.md`,
 `ARTIST_NOIMAGE_NOWIKI.md`, `DOCKETS.md`, and `dockets/*.md`, and remove

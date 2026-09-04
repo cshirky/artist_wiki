@@ -46,6 +46,41 @@ def _plural(n, singular, plural):
     return singular if n == 1 else plural
 
 
+def replace_plain_section(article, name, new_body):
+    """Like replace_section, but for sections with no "(N)" count suffix in
+    their <summary> — Own site / Social media / Bio."""
+    pattern = re.compile(
+        r'(<details><summary>' + re.escape(name) + r'</summary>)'
+        r'(?:<ul>.*?</ul>|<p class="empty">.*?</p>)(</details>)',
+        re.S,
+    )
+    replacement = rf"\g<1>{new_body}\g<2>"
+    new_article, n = pattern.subn(replacement, article, count=1)
+    if n != 1:
+        raise ValueError(f"section {name!r} not found/replaced (n={n})")
+    return new_article
+
+
+def apply_bio_research(text, slug, own_site=None, social_media=None, bio=None, note=None):
+    """Entry point for the Own Site/Social Media/Bio phase (bio_batch_NN.py
+    scripts). These three sections carry no "(N)" count and aren't part of
+    the gallery/press docket quality score — unlike apply_research, nothing
+    here is auto-derived, so pass exactly the li(...) lists you want
+    rendered for each section you're filling in (leave a param None to skip
+    touching that section)."""
+    m = get_article_span(text, slug)
+    article = m.group(0)
+    if own_site is not None:
+        article = replace_plain_section(article, "Own site", build_ul(own_site))
+    if social_media is not None:
+        article = replace_plain_section(article, "Social media", build_ul(social_media))
+    if bio is not None:
+        article = replace_plain_section(article, "Bio", build_ul(bio))
+    if note is not None:
+        article = append_note(article, note)
+    return text[: m.start()] + article + text[m.end() :]
+
+
 def replace_quality(article, score, g, p, w):
     pattern = re.compile(
         r'Docket quality: <strong>\d/5</strong> — \d+ gallery links?, \d+ press links?, \d+ wikipedia mentions?'
