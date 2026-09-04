@@ -26,6 +26,8 @@ header { position: sticky; top: 0; background: var(--bg); padding: 1rem 0; borde
 h1 { font-size: 1.3rem; margin: 0 0 .5rem; }
 #count { color: var(--muted); font-size: .9rem; }
 #filter { width: 100%; max-width: 420px; padding: .5rem .7rem; font-size: 1rem; border: 1px solid var(--border); border-radius: 6px; background: var(--card-bg); color: var(--fg); margin-top: .5rem; }
+#openAllLabel { display: flex; align-items: center; gap: .4rem; margin-top: .5rem; font-size: .9rem; color: var(--muted); cursor: pointer; }
+#openAllLabel input { cursor: pointer; }
 main { max-width: 900px; margin: 0 auto; }
 .artist { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.2rem; margin: 1rem 0; }
 .artist h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
@@ -50,6 +52,7 @@ a { color: var(--accent); }
   <h1>Studio Museum Artist Dockets</h1>
   <div id="count">287 artists</div>
   <input id="filter" type="text" placeholder="Filter by name or any docket text…">
+  <label id="openAllLabel"><input id="openAll" type="checkbox"> Open all sections</label>
 </header>
 <main>
 
@@ -11137,6 +11140,14 @@ function applyFilter() {
 }
 filterInput.addEventListener('input', applyFilter);
 applyFilter();
+
+const openAllCheckbox = document.getElementById('openAll');
+openAllCheckbox.addEventListener('change', () => {
+  const isOpen = openAllCheckbox.checked;
+  for (const details of document.querySelectorAll('.artist details')) {
+    details.open = isOpen;
+  }
+});
 </script>
 </body>
 </html>
