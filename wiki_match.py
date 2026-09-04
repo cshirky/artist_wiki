@@ -19,12 +19,15 @@ art-related keyword.
 
 Usage:
     python3 wiki_match.py "Artist Name" [--dates "b. 1950"]
-    python3 wiki_match.py --recheck ARTIST_DATA/ARTIST_IMAGE_NOWIKI.md
+    python3 wiki_match.py --recheck FILE
 
 --recheck parses "## N. Artist Name" headings (numbered or not) and their
 "- Dates:" lines from a markdown file in the ARTIST_DATA conventions and
 reports any names the matcher can now resolve — artists gain Wikipedia
-pages over time, so this is meant to be re-run occasionally.
+pages over time, so this is meant to be re-run occasionally. (The original
+NOWIKI pool files this was built for were retired once their contents
+moved into ARTIST_DATA/dockets.html; point it at a hand-crafted file in
+the same convention if needed.)
 """
 
 import argparse
@@ -183,7 +186,7 @@ def looks_art_related(summary: dict) -> bool:
 # Hand-verified matches for names the automatic tiers get wrong or miss —
 # Wikipedia titles the page differently, the museum's spelling differs, or
 # the plain name lands on a namesake/disambiguation page. Checked against
-# the museum's artist dates; see ARTIST_DATA/ARTIST_IMAGE_NOWIKI.md history.
+# the museum's artist dates; see ARTIST_DATA/ARTIST_ERRATA.md for rationale.
 MANUAL_WIKI_MATCHES = {
     "Al Loving": "Alvin D. Loving",
     "Antony Charles Robert Armstrong-Jones": "Antony Armstrong-Jones, 1st Earl of Snowdon",

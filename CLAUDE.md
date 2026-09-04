@@ -6,14 +6,19 @@ each one (own site, social media, bio, exhibition history, press,
 Wikipedia mentions-without-an-article) — evidence a future Wikipedia
 article could be built from.
 
-## Current status — resume point (2026-09-03)
+## Current status — resume point (2026-09-04)
 
-**`ARTIST_DATA/dockets.html` is now the canonical, hand/programmatically-
-edited record.** The `ARTIST_IMAGE_NOWIKI.md`/`ARTIST_NOIMAGE_NOWIKI.md`
-pools, `DOCKETS.md`, and the individual `dockets/*.md` files are no longer
-updated — they're legacy inputs, slated for deletion once this migration
-is done. `build_dockets_page.py` (the old .md → HTML generator) is
-likewise obsolete; don't run it, it would overwrite the hand-edits below.
+**`ARTIST_DATA/dockets.html` is the canonical, hand/programmatically-
+edited record.** The old `.md`-based pipeline it replaced — the
+`ARTIST_IMAGE_NOWIKI.md`/`ARTIST_NOIMAGE_NOWIKI.md` pools, `DOCKETS.md`,
+the individual `dockets/*.md` files, `build_dockets_page.py` (the old
+.md → HTML generator), and `merge_nowiki_into_dockets.py` (the one-off
+migration script that folded the pools into the dockets) — has been
+deleted (2026-09-04) now that the migration is complete. Don't recreate
+any of it; all research happens directly in `dockets.html` via
+`docket_html_utils.py` helpers (`apply_research`, `apply_bio_research`,
+etc.), invoked from one-off `research_batch_NN.py`/`bio_batch_NN.py`
+scripts.
 
 **Gallery/press research** (find real exhibition venues and press
 mentions for each artist, write them into the "Shown at" / "Press"
@@ -167,10 +172,11 @@ concrete work here is resolving these, not more research:**
 - This phase is large (~164 artists remaining) and will take many
   sessions, same as the gallery/press phase did across 8 batches.
 
-Once both phases are done and reviewed, retire `ARTIST_IMAGE_NOWIKI.md`,
-`ARTIST_NOIMAGE_NOWIKI.md`, `DOCKETS.md`, and `dockets/*.md`, and remove
-this section along with the now-inapplicable parts of "Docket workflow"
-and "Architecture" below.
+The legacy pool/docket files named above have been deleted (2026-09-04);
+"Architecture" and "Docket workflow" below now describe the current
+`dockets.html`-based process. The outstanding-flags items above (missed
+Wikipedia matches, date conflicts, namesake risks) are still open — that's
+the next concrete work here, not this section itself.
 
 ## Relationship to museum_flashcards
 
@@ -223,9 +229,12 @@ CLAUDE.md, not left to be re-explained per machine.
 - `wiki_match.py` — the Wikipedia artist matcher (tiered lookup, identity
   gates, `MANUAL_WIKI_MATCHES` hand-verified overrides), imported by
   `fetch_data.py` and usable standalone: `python3 wiki_match.py "Name"
-  --dates "b. 1950"` for one-off checks, `--recheck
-  ARTIST_DATA/ARTIST_IMAGE_NOWIKI.md` to spot artists who have since gained
-  a Wikipedia page. Hand-verified matches go in `MANUAL_WIKI_MATCHES` here.
+  --dates "b. 1950"` for one-off checks. `--recheck FILE` re-runs the
+  matcher over a markdown file's `"## N. Artist Name"`/`"- Dates:"` entries
+  to spot artists who've since gained a Wikipedia page — it has no current
+  input file since the old NOWIKI pools it was built for were retired; point
+  it at a hand-crafted file in the same convention if needed. Hand-verified
+  matches go in `MANUAL_WIKI_MATCHES` here.
 - `dedupe_artworks.py` — one-off retroactive dedup fix for the already-
   fetched `data/*.json`, without re-hitting the API or re-running the slow
   Wikipedia lookups. `fetch_data.py` already dedupes at fetch time going
@@ -236,13 +245,14 @@ CLAUDE.md, not left to be re-explained per machine.
   working dataset: one record per artist (name, dates, genres, artwork
   count, Wikipedia match if any) — the source for who has no Wikipedia
   page and is a docket candidate.
-- `ARTIST_DATA/` — the actual research output, organized into four pools by
-  image and Wikipedia status:
-  - `ARTIST_IMAGE_NOWIKI.md` — in-app (flashcards) artists with no
-    confident Wikipedia match, with the manual review workflow documented
-    in its intro.
-  - `ARTIST_NOIMAGE_NOWIKI.md` — museum-listed artists with no artwork
-    entries/images and no Wikipedia match — the background-docket pool.
+- `ARTIST_DATA/` — the actual research output:
+  - `dockets.html` — the canonical record: one `<article>` per no-Wikipedia
+    artist (own site, social media, bio, shown-at venues, press, Wikipedia
+    mentions, notes), covering all 287 artists that were once split across
+    the old NOWIKI pools. Status (unreviewed/draft/verified) lives in each
+    article's `data-status` attribute (not rendered); a 0–5 docket quality
+    score is derived from the gallery/press/Wikipedia-mention counts. Edit
+    it via the `docket_html_utils.py` helpers, not by hand-crafting HTML.
   - `ARTIST_NOIMAGE_WIKI.md` — no-image artists whose Wikipedia pages the
     matcher found; proposals pending review.
   - `ARTIST_ERRATA.md` — hand-resolved matches and museum-side
@@ -250,28 +260,28 @@ CLAUDE.md, not left to be re-explained per machine.
   - `DUPLICATE_CANDIDATES.md` — museum-side multiple entries suspected of
     being the same artist under different spellings/names; draft pending
     confirmation.
-  - `dockets/` + `DOCKETS.md` — one background-research docket per
-    no-Wikipedia artist (own site, social, bio, venues, press, Wikipedia
-    mentions). Status (unreviewed/draft/verified) and a 0–5 docket quality
-    score live in each docket's header; see `DOCKETS.md` for the scoring
-    rubric and the full index.
+- `docket_html_utils.py` — helpers for editing `dockets.html`
+  programmatically: `apply_research(...)` (Shown at/Press/Wikipedia
+  mentions, drives the quality score), `apply_bio_research(...)` (Own
+  site/Social media/Bio, uncounted), `replace_quality()`,
+  `set_status_draft()`, `get_article_span()`. Used from one-off
+  `research_batch_NN.py`/`bio_batch_NN.py` scripts, each covering a slice
+  of the 287 artists — see git history for what each batch covered.
 
 ## Docket workflow
 
-1. An artist lands in a docket pool (`ARTIST_IMAGE_NOWIKI.md` or
-   `ARTIST_NOIMAGE_NOWIKI.md`) because `wiki_match.py` found no confident
-   Wikipedia match.
-2. A docket is scaffolded in `dockets/<slug>.md` with the standard section
-   headers (Own site, Social media, Bio, Shown at, Press, Wikipedia
-   mentions, Notes) and `Status: unreviewed`.
-3. Research fills in each section with linked, sourced evidence. `Status`
-   moves to `draft` once links are gathered (unverified), then `verified`
-   after review. The docket quality score is recomputed per the rubric in
-   `DOCKETS.md`.
-4. If research turns up a Wikipedia article the matcher missed (wrong
+1. An artist has an `<article>` in `dockets.html` because `wiki_match.py`
+   found no confident Wikipedia match for them.
+2. Research fills in each section (Own site, Social media, Bio, Shown at,
+   Press, Wikipedia mentions, Notes) with linked, sourced evidence, via
+   `docket_html_utils.py`'s `apply_research`/`apply_bio_research` helpers.
+   `data-status` moves from `unreviewed` to `draft` once links are gathered
+   (unverified), then `verified` after review. The docket quality score is
+   recomputed automatically by `apply_research`/`replace_quality()` from
+   the Shown-at/Press/Wikipedia-mention counts.
+3. If research turns up a Wikipedia article the matcher missed (wrong
    title, disambiguation, a namesake-adjacent match), add it to
-   `MANUAL_WIKI_MATCHES` in `wiki_match.py`, move the artist's entry to
-   `ARTIST_ERRATA.md`, and drop the now-obsolete docket.
-5. If research reveals two pool entries are the same artist under
-   different spellings, record it in `DUPLICATE_CANDIDATES.md` before
-   consolidating.
+   `MANUAL_WIKI_MATCHES` in `wiki_match.py` and move the artist's entry to
+   `ARTIST_ERRATA.md` (drop or flag the now-obsolete `dockets.html` entry).
+4. If research reveals two entries are the same artist under different
+   spellings, record it in `DUPLICATE_CANDIDATES.md` before consolidating.
